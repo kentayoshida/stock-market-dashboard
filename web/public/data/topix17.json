@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-18",
-  "generated_at": "2026-12-18T14:28:01+00:00",
-  "data_source": "yfinance",
+  "as_of": "2026-12-21",
+  "generated_at": "2026-12-21T17:17:49+00:00",
+  "data_source": "yfinance+stooq",
   "currency": "JPY",
   "market": "JP",
   "periods": [
@@ -22,8 +22,8 @@
     "default": "code_order"
   },
   "coverage": {
-    "ok": 17,
-    "no_data": 0,
+    "ok": 16,
+    "no_data": 1,
     "total": 17
   },
   "disclaimer": "情報提供目的であり投資助言ではありません。",
@@ -89,42 +89,42 @@
         "source": "jquants",
         "review": false,
         "status": "ok",
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-21",
         "returns": {
           "1D": {
-            "price": 0.74,
+            "price": 1.7,
             "total": null
           },
           "1W": {
-            "price": 1.72,
+            "price": 2.47,
             "total": null
           },
           "1M": {
-            "price": 0.53,
+            "price": 6.41,
             "total": null
           },
           "3M": {
-            "price": -6.03,
+            "price": -4.44,
             "total": null
           },
           "6M": {
-            "price": -5.5,
+            "price": -3.34,
             "total": null
           },
           "YTD": {
-            "price": 12.77,
+            "price": 14.69,
             "total": null
           },
           "1Y": {
-            "price": 14.52,
+            "price": 15.55,
             "total": null
           },
           "DD_52WH": {
-            "price": -8.41,
+            "price": -6.85,
             "total": null
           },
           "UP_52WL": {
-            "price": 14.52,
+            "price": 14.82,
             "total": null
           }
         },
@@ -137,42 +137,42 @@
         "source": "jquants",
         "review": false,
         "status": "ok",
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-21",
         "returns": {
           "1D": {
-            "price": 1.08,
+            "price": 2.38,
             "total": null
           },
           "1W": {
-            "price": 2.48,
+            "price": 3.97,
             "total": null
           },
           "1M": {
-            "price": -0.07,
+            "price": 7.07,
             "total": null
           },
           "3M": {
-            "price": -6.92,
+            "price": -4.7,
             "total": null
           },
           "6M": {
-            "price": -3.59,
+            "price": 0.18,
             "total": null
           },
           "YTD": {
-            "price": 13.22,
+            "price": 15.92,
             "total": null
           },
           "1Y": {
-            "price": 15.23,
+            "price": 16.94,
             "total": null
           },
           "DD_52WH": {
-            "price": -8.82,
+            "price": -6.64,
             "total": null
           },
           "UP_52WL": {
-            "price": 15.23,
+            "price": 16.03,
             "total": null
           }
         },
@@ -185,42 +185,42 @@
         "source": "jquants",
         "review": false,
         "status": "ok",
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-21",
         "returns": {
           "1D": {
-            "price": 0.55,
+            "price": 1.35,
             "total": null
           },
           "1W": {
-            "price": 0.88,
+            "price": 1.61,
             "total": null
           },
           "1M": {
-            "price": 1.69,
+            "price": 6.58,
             "total": null
           },
           "3M": {
-            "price": -5.24,
+            "price": -3.96,
             "total": null
           },
           "6M": {
-            "price": -7.64,
+            "price": -6.35,
             "total": null
           },
           "YTD": {
-            "price": 13.77,
+            "price": 15.31,
             "total": null
           },
           "1Y": {
-            "price": 15.39,
+            "price": 16.09,
             "total": null
           },
           "DD_52WH": {
-            "price": -9.25,
+            "price": -8.03,
             "total": null
           },
           "UP_52WL": {
-            "price": 15.39,
+            "price": 15.43,
             "total": null
           }
         },
@@ -233,42 +233,42 @@
         "source": "jquants",
         "review": false,
         "status": "ok",
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-21",
         "returns": {
           "1D": {
-            "price": 0.53,
+            "price": 1.09,
             "total": null
           },
           "1W": {
-            "price": 1.37,
+            "price": 1.17,
             "total": null
           },
           "1M": {
-            "price": 0.32,
+            "price": 5.35,
             "total": null
           },
           "3M": {
-            "price": -4.76,
+            "price": -3.72,
             "total": null
           },
           "6M": {
-            "price": -7.02,
+            "price": -6.21,
             "total": null
           },
           "YTD": {
-            "price": 11.73,
+            "price": 12.96,
             "total": null
           },
           "1Y": {
-            "price": 13.06,
+            "price": 13.52,
             "total": null
           },
           "DD_52WH": {
-            "price": -8.4,
+            "price": -7.4,
             "total": null
           },
           "UP_52WL": {
-            "price": 13.06,
+            "price": 13.24,
             "total": null
           }
         },
@@ -281,30 +281,30 @@
         "source": "jquants",
         "review": false,
         "status": "ok",
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-21",
         "returns": {
           "1D": {
-            "price": 0.13,
+            "price": 0.92,
             "total": null
           },
           "1W": {
-            "price": 1.58,
+            "price": 1.12,
             "total": null
           },
           "1M": {
-            "price": 0.28,
+            "price": 5.17,
             "total": null
           },
           "3M": {
-            "price": -7.67,
+            "price": -6.82,
             "total": null
           },
           "6M": {
-            "price": -4.05,
+            "price": -3.09,
             "total": null
           },
           "YTD": {
-            "price": 10.35,
+            "price": 11.36,
             "total": null
           },
           "1Y": {
@@ -312,11 +312,11 @@
             "total": null
           },
           "DD_52WH": {
-            "price": -9.08,
+            "price": -8.24,
             "total": null
           },
           "UP_52WL": {
-            "price": 12.25,
+            "price": 12.07,
             "total": null
           }
         },
@@ -329,42 +329,42 @@
         "source": "jquants",
         "review": false,
         "status": "ok",
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-21",
         "returns": {
           "1D": {
-            "price": 0.7,
+            "price": 1.67,
             "total": null
           },
           "1W": {
-            "price": 0.74,
+            "price": 1.45,
             "total": null
           },
           "1M": {
-            "price": -0.91,
+            "price": 4.68,
             "total": null
           },
           "3M": {
-            "price": -6.22,
+            "price": -4.65,
             "total": null
           },
           "6M": {
-            "price": -4.4,
+            "price": -2.0,
             "total": null
           },
           "YTD": {
-            "price": 15.65,
+            "price": 17.58,
             "total": null
           },
           "1Y": {
-            "price": 17.61,
+            "price": 18.5,
             "total": null
           },
           "DD_52WH": {
-            "price": -8.12,
+            "price": -6.59,
             "total": null
           },
           "UP_52WL": {
-            "price": 17.61,
+            "price": 17.81,
             "total": null
           }
         },
@@ -377,42 +377,42 @@
         "source": "jquants",
         "review": false,
         "status": "ok",
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-21",
         "returns": {
           "1D": {
-            "price": 0.79,
+            "price": 1.72,
             "total": null
           },
           "1W": {
-            "price": 2.74,
+            "price": 3.53,
             "total": null
           },
           "1M": {
-            "price": 2.06,
+            "price": 8.23,
             "total": null
           },
           "3M": {
-            "price": -5.71,
+            "price": -4.08,
             "total": null
           },
           "6M": {
-            "price": -6.59,
+            "price": -4.71,
             "total": null
           },
           "YTD": {
-            "price": 9.82,
+            "price": 11.71,
             "total": null
           },
           "1Y": {
-            "price": 11.35,
+            "price": 12.52,
             "total": null
           },
           "DD_52WH": {
-            "price": -9.92,
+            "price": -8.37,
             "total": null
           },
           "UP_52WL": {
-            "price": 11.35,
+            "price": 11.95,
             "total": null
           }
         },
@@ -425,42 +425,42 @@
         "source": "jquants",
         "review": false,
         "status": "ok",
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-21",
         "returns": {
           "1D": {
-            "price": 0.76,
+            "price": 1.7,
             "total": null
           },
           "1W": {
-            "price": 1.76,
+            "price": 2.5,
             "total": null
           },
           "1M": {
-            "price": 0.56,
+            "price": 6.44,
             "total": null
           },
           "3M": {
-            "price": -6.08,
+            "price": -4.49,
             "total": null
           },
           "6M": {
-            "price": -5.53,
+            "price": -3.37,
             "total": null
           },
           "YTD": {
-            "price": 12.88,
+            "price": 14.8,
             "total": null
           },
           "1Y": {
-            "price": 14.66,
+            "price": 15.68,
             "total": null
           },
           "DD_52WH": {
-            "price": -8.43,
+            "price": -6.88,
             "total": null
           },
           "UP_52WL": {
-            "price": 14.66,
+            "price": 14.94,
             "total": null
           }
         },
@@ -473,42 +473,42 @@
         "source": "jquants",
         "review": false,
         "status": "ok",
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-21",
         "returns": {
           "1D": {
-            "price": 0.23,
+            "price": 0.86,
             "total": null
           },
           "1W": {
-            "price": 1.85,
+            "price": 1.65,
             "total": null
           },
           "1M": {
-            "price": 1.1,
+            "price": 5.29,
             "total": null
           },
           "3M": {
-            "price": -6.43,
+            "price": -5.62,
             "total": null
           },
           "6M": {
-            "price": -1.34,
+            "price": -0.49,
             "total": null
           },
           "YTD": {
-            "price": 4.68,
+            "price": 5.58,
             "total": null
           },
           "1Y": {
-            "price": 7.19,
+            "price": 7.16,
             "total": null
           },
           "DD_52WH": {
-            "price": -8.78,
+            "price": -7.99,
             "total": null
           },
           "UP_52WL": {
-            "price": 7.19,
+            "price": 6.93,
             "total": null
           }
         },
@@ -521,42 +521,42 @@
         "source": "jquants",
         "review": false,
         "status": "ok",
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-21",
         "returns": {
           "1D": {
-            "price": -0.12,
+            "price": 2.47,
             "total": null
           },
           "1W": {
-            "price": 2.61,
+            "price": 2.59,
             "total": null
           },
           "1M": {
-            "price": 1.26,
+            "price": 9.99,
             "total": null
           },
           "3M": {
-            "price": -15.17,
+            "price": -13.08,
             "total": null
           },
           "6M": {
-            "price": -4.86,
+            "price": 0.14,
             "total": null
           },
           "YTD": {
-            "price": -0.99,
+            "price": 1.46,
             "total": null
           },
           "1Y": {
-            "price": 3.12,
+            "price": 4.02,
             "total": null
           },
           "DD_52WH": {
-            "price": -18.91,
+            "price": -16.9,
             "total": null
           },
           "UP_52WL": {
-            "price": 7.34,
+            "price": 9.99,
             "total": null
           }
         },
@@ -569,42 +569,42 @@
         "source": "jquants",
         "review": false,
         "status": "ok",
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-21",
         "returns": {
           "1D": {
-            "price": 0.84,
+            "price": 1.81,
             "total": null
           },
           "1W": {
-            "price": 1.5,
+            "price": 2.47,
             "total": null
           },
           "1M": {
-            "price": 0.96,
+            "price": 6.83,
             "total": null
           },
           "3M": {
-            "price": -3.43,
+            "price": -1.68,
             "total": null
           },
           "6M": {
-            "price": -3.94,
+            "price": -1.56,
             "total": null
           },
           "YTD": {
-            "price": 16.73,
+            "price": 18.83,
             "total": null
           },
           "1Y": {
-            "price": 18.54,
+            "price": 19.78,
             "total": null
           },
           "DD_52WH": {
-            "price": -6.56,
+            "price": -4.88,
             "total": null
           },
           "UP_52WL": {
-            "price": 18.54,
+            "price": 18.98,
             "total": null
           }
         },
@@ -617,42 +617,42 @@
         "source": "jquants",
         "review": false,
         "status": "ok",
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-21",
         "returns": {
           "1D": {
-            "price": -0.09,
+            "price": 2.68,
             "total": null
           },
           "1W": {
-            "price": 2.86,
+            "price": 2.83,
             "total": null
           },
           "1M": {
-            "price": 1.42,
+            "price": 10.7,
             "total": null
           },
           "3M": {
-            "price": -14.95,
+            "price": -12.67,
             "total": null
           },
           "6M": {
-            "price": -3.88,
+            "price": 1.64,
             "total": null
           },
           "YTD": {
-            "price": 1.9,
+            "price": 4.63,
             "total": null
           },
           "1Y": {
-            "price": 6.58,
+            "price": 7.59,
             "total": null
           },
           "DD_52WH": {
-            "price": -18.42,
+            "price": -16.23,
             "total": null
           },
           "UP_52WL": {
-            "price": 7.81,
+            "price": 10.7,
             "total": null
           }
         },
@@ -665,42 +665,42 @@
         "source": "jquants",
         "review": false,
         "status": "ok",
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-21",
         "returns": {
           "1D": {
-            "price": 0.92,
+            "price": -0.31,
             "total": null
           },
           "1W": {
-            "price": 3.75,
+            "price": 0.84,
             "total": null
           },
           "1M": {
-            "price": 1.98,
+            "price": 2.31,
             "total": null
           },
           "3M": {
-            "price": -1.38,
+            "price": -1.68,
             "total": null
           },
           "6M": {
-            "price": -3.43,
+            "price": -4.13,
             "total": null
           },
           "YTD": {
-            "price": -15.23,
+            "price": -15.49,
             "total": null
           },
           "1Y": {
-            "price": -14.84,
+            "price": -15.56,
             "total": null
           },
           "DD_52WH": {
-            "price": -17.46,
+            "price": -17.71,
             "total": null
           },
           "UP_52WL": {
-            "price": 5.82,
+            "price": 5.49,
             "total": null
           }
         },
@@ -771,7 +771,7 @@
       "no_data": 0,
       "total": 15
     },
-    "as_of": "2026-12-18"
+    "as_of": "2026-12-21"
   },
   "block": {
     "id": "topix17",
@@ -1107,53 +1107,46 @@
         "code": "1623",
         "ticker": "1623",
         "review": false,
-        "status": "ok",
-        "as_of": "2026-12-18",
+        "status": "no_data",
+        "as_of": null,
+        "momentum": null,
         "returns": {
           "1D": {
-            "price": 0.02,
+            "price": null,
             "total": null
           },
           "1W": {
-            "price": 3.16,
+            "price": null,
             "total": null
           },
           "1M": {
-            "price": -0.96,
+            "price": null,
             "total": null
           },
           "3M": {
-            "price": -30.79,
+            "price": null,
             "total": null
           },
           "6M": {
-            "price": -37.94,
+            "price": null,
             "total": null
           },
           "YTD": {
-            "price": -2.32,
+            "price": null,
             "total": null
           },
           "1Y": {
-            "price": 4.17,
-            "total": 5.12
+            "price": null,
+            "total": null
           },
           "DD_52WH": {
-            "price": -50.64,
+            "price": null,
             "total": null
           },
           "UP_52WL": {
-            "price": 10.28,
+            "price": null,
             "total": null
           }
-        },
-        "momentum": {
-          "cross": "dead",
-          "days_since_cross": 108,
-          "sma25": 43283.2,
-          "sma75": 54431.2,
-          "rsi": 44.1,
-          "rsi_state": "neutral"
         }
       },
       {
