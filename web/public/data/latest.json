@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-21",
-  "generated_at": "2026-12-22T02:37:08+00:00",
-  "data_source": "yfinance",
+  "as_of": "2026-12-22",
+  "generated_at": "2026-12-23T01:13:13+00:00",
+  "data_source": "yfinance+stooq",
   "currency": "USD",
   "periods": [
     "1D",
@@ -18,8 +18,8 @@
     "1Y"
   ],
   "coverage": {
-    "ok": 47,
-    "no_data": 0,
+    "ok": 46,
+    "no_data": 1,
     "total": 47
   },
   "disclaimer": "情報提供目的であり投資助言ではありません。",
@@ -519,52 +519,52 @@
           "ticker": "IJK",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-21",
+          "as_of": "2026-12-22",
           "stale": false,
           "returns": {
             "1D": {
-              "price": 0.25,
+              "price": -0.72,
               "total": null
             },
             "1W": {
-              "price": 2.8,
+              "price": 3.63,
               "total": null
             },
             "1M": {
-              "price": 8.63,
+              "price": 7.85,
               "total": null
             },
             "3M": {
-              "price": -1.9,
+              "price": -3.13,
               "total": null
             },
             "6M": {
-              "price": -6.09,
+              "price": -7.31,
               "total": null
             },
             "YTD": {
-              "price": 12.12,
+              "price": 11.31,
               "total": null
             },
             "1Y": {
-              "price": 10.61,
-              "total": 11.3
+              "price": 8.64,
+              "total": 9.32
             },
             "DD_52WH": {
-              "price": -8.81,
+              "price": -9.46,
               "total": null
             },
             "UP_52WL": {
-              "price": 12.12,
+              "price": 11.31,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 67,
-            "sma25": 106.4,
-            "sma75": 108.7,
-            "rsi": 54.3,
+            "days_since_cross": 68,
+            "sma25": 106.45,
+            "sma75": 108.62,
+            "rsi": 51.9,
             "rsi_state": "neutral"
           }
         },
@@ -573,52 +573,52 @@
           "ticker": "IJT",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-21",
+          "as_of": "2026-12-22",
           "stale": false,
           "returns": {
             "1D": {
-              "price": 0.33,
+              "price": -0.63,
               "total": null
             },
             "1W": {
-              "price": 2.4,
+              "price": 3.88,
               "total": null
             },
             "1M": {
-              "price": 5.04,
+              "price": 4.39,
               "total": null
             },
             "3M": {
-              "price": -1.56,
+              "price": -2.43,
               "total": null
             },
             "6M": {
-              "price": -5.46,
+              "price": -6.39,
               "total": null
             },
             "YTD": {
-              "price": 14.34,
+              "price": 13.62,
               "total": null
             },
             "1Y": {
-              "price": 12.03,
-              "total": 13.06
+              "price": 10.02,
+              "total": 11.03
             },
             "DD_52WH": {
-              "price": -9.87,
+              "price": -10.43,
               "total": null
             },
             "UP_52WL": {
-              "price": 15.44,
+              "price": 14.72,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 67,
-            "sma25": 160.55,
-            "sma75": 162.5,
-            "rsi": 51.1,
+            "days_since_cross": 68,
+            "sma25": 160.46,
+            "sma75": 162.37,
+            "rsi": 49.0,
             "rsi_state": "neutral"
           }
         },
@@ -2005,54 +2005,45 @@
           "label": "短期債",
           "ticker": "SHY",
           "review": false,
-          "status": "ok",
-          "as_of": "2026-12-21",
-          "stale": false,
+          "status": "no_data",
+          "as_of": null,
           "returns": {
             "1D": {
-              "price": -0.07,
+              "price": null,
               "total": null
             },
             "1W": {
-              "price": -0.49,
+              "price": null,
               "total": null
             },
             "1M": {
-              "price": -0.69,
+              "price": null,
               "total": null
             },
             "3M": {
-              "price": -0.3,
+              "price": null,
               "total": null
             },
             "6M": {
-              "price": -1.15,
+              "price": null,
               "total": null
             },
             "YTD": {
-              "price": -2.14,
+              "price": null,
               "total": null
             },
             "1Y": {
-              "price": -2.07,
-              "total": 1.53
+              "price": null,
+              "total": null
             },
             "DD_52WH": {
-              "price": -2.56,
+              "price": null,
               "total": null
             },
             "UP_52WL": {
-              "price": 0.0,
+              "price": null,
               "total": null
             }
-          },
-          "momentum": {
-            "cross": "golden",
-            "days_since_cross": 2,
-            "sma25": 81.36,
-            "sma75": 81.34,
-            "rsi": 36.6,
-            "rsi_state": "neutral"
           }
         },
         {
