@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-23",
-  "generated_at": "2026-12-24T01:18:45+00:00",
+  "generated_at": "2026-12-25T01:13:06+00:00",
   "data_source": "yfinance",
   "currency": "USD",
   "periods": [
@@ -33,52 +33,52 @@
           "ticker": "DIA",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": -0.05,
+              "price": 0.61,
               "total": null
             },
             "1W": {
-              "price": 4.1,
+              "price": 4.33,
               "total": null
             },
             "1M": {
-              "price": 3.33,
+              "price": 0.88,
               "total": null
             },
             "3M": {
-              "price": -4.03,
+              "price": -2.75,
               "total": null
             },
             "6M": {
-              "price": -3.86,
+              "price": -3.18,
               "total": null
             },
             "YTD": {
-              "price": 3.44,
+              "price": 4.08,
               "total": null
             },
             "1Y": {
-              "price": 2.83,
-              "total": 4.33
+              "price": 3.29,
+              "total": 4.8
             },
             "DD_52WH": {
-              "price": -8.42,
+              "price": -7.86,
               "total": null
             },
             "UP_52WL": {
-              "price": 10.13,
+              "price": 10.81,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 60,
-            "sma25": 498.3,
-            "sma75": 512.03,
-            "rsi": 47.5,
+            "days_since_cross": 61,
+            "sma25": 498.01,
+            "sma75": 511.66,
+            "rsi": 50.1,
             "rsi_state": "neutral"
           }
         },
@@ -87,52 +87,52 @@
           "ticker": "SPY",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": -0.38,
+              "price": 0.79,
               "total": null
             },
             "1W": {
-              "price": 5.83,
+              "price": 5.5,
               "total": null
             },
             "1M": {
-              "price": 5.64,
+              "price": 1.68,
               "total": null
             },
             "3M": {
-              "price": -5.78,
+              "price": -4.35,
               "total": null
             },
             "6M": {
-              "price": -2.11,
+              "price": 0.12,
               "total": null
             },
             "YTD": {
-              "price": 6.86,
+              "price": 7.7,
               "total": null
             },
             "1Y": {
-              "price": 6.41,
-              "total": 7.59
+              "price": 6.76,
+              "total": 7.94
             },
             "DD_52WH": {
-              "price": -6.47,
+              "price": -5.73,
               "total": null
             },
             "UP_52WL": {
-              "price": 15.31,
+              "price": 16.21,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 29,
-            "sma25": 720.02,
-            "sma75": 749.22,
-            "rsi": 51.8,
+            "days_since_cross": 30,
+            "sma25": 720.1,
+            "sma75": 748.8,
+            "rsi": 54.3,
             "rsi_state": "neutral"
           }
         },
@@ -141,52 +141,52 @@
           "ticker": "QQQ",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": -1.3,
+              "price": 1.21,
               "total": null
             },
             "1W": {
-              "price": 6.81,
+              "price": 6.0,
               "total": null
             },
             "1M": {
-              "price": 9.98,
+              "price": 4.03,
               "total": null
             },
             "3M": {
-              "price": -10.47,
+              "price": -8.63,
               "total": null
             },
             "6M": {
-              "price": -9.32,
+              "price": -5.1,
               "total": null
             },
             "YTD": {
-              "price": 8.93,
+              "price": 10.25,
               "total": null
             },
             "1Y": {
-              "price": 8.07,
-              "total": 8.63
+              "price": 8.86,
+              "total": 9.43
             },
             "DD_52WH": {
-              "price": -11.91,
+              "price": -10.85,
               "total": null
             },
             "UP_52WL": {
-              "price": 19.87,
+              "price": 21.31,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 30,
-            "sma25": 651.02,
-            "sma75": 694.82,
-            "rsi": 53.0,
+            "days_since_cross": 31,
+            "sma25": 651.83,
+            "sma75": 694.27,
+            "rsi": 55.5,
             "rsi_state": "neutral"
           }
         },
@@ -195,52 +195,52 @@
           "ticker": "IJH",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": -0.34,
+              "price": 0.69,
               "total": null
             },
             "1W": {
-              "price": 3.31,
+              "price": 3.14,
               "total": null
             },
             "1M": {
-              "price": 3.62,
+              "price": 0.86,
               "total": null
             },
             "3M": {
-              "price": -3.25,
+              "price": -2.0,
               "total": null
             },
             "6M": {
-              "price": -6.56,
+              "price": -4.95,
               "total": null
             },
             "YTD": {
-              "price": 7.7,
+              "price": 8.44,
               "total": null
             },
             "1Y": {
-              "price": 5.43,
-              "total": 6.8
+              "price": 6.47,
+              "total": 7.86
             },
             "DD_52WH": {
-              "price": -9.65,
+              "price": -9.03,
               "total": null
             },
             "UP_52WL": {
-              "price": 8.37,
+              "price": 9.12,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 67,
+            "days_since_cross": 68,
             "sma25": 71.52,
-            "sma75": 72.7,
-            "rsi": 46.8,
+            "sma75": 72.65,
+            "rsi": 49.5,
             "rsi_state": "neutral"
           }
         },
@@ -249,52 +249,52 @@
           "ticker": "IJR",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": -0.51,
+              "price": 0.51,
               "total": null
             },
             "1W": {
-              "price": 3.7,
+              "price": 3.29,
               "total": null
             },
             "1M": {
-              "price": 1.26,
+              "price": -1.26,
               "total": null
             },
             "3M": {
-              "price": -4.86,
+              "price": -3.29,
               "total": null
             },
             "6M": {
-              "price": -7.22,
+              "price": -6.43,
               "total": null
             },
             "YTD": {
-              "price": 10.59,
+              "price": 11.16,
               "total": null
             },
             "1Y": {
-              "price": 7.79,
-              "total": 9.33
+              "price": 8.84,
+              "total": 10.39
             },
             "DD_52WH": {
-              "price": -11.65,
+              "price": -11.2,
               "total": null
             },
             "UP_52WL": {
-              "price": 10.59,
+              "price": 11.16,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 66,
-            "sma25": 135.04,
-            "sma75": 137.77,
-            "rsi": 44.2,
+            "days_since_cross": 67,
+            "sma25": 134.9,
+            "sma75": 137.63,
+            "rsi": 46.2,
             "rsi_state": "neutral"
           }
         },
@@ -303,52 +303,52 @@
           "ticker": "IWB",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": -0.39,
+              "price": 0.79,
               "total": null
             },
             "1W": {
-              "price": 5.92,
+              "price": 5.64,
               "total": null
             },
             "1M": {
-              "price": 5.53,
+              "price": 1.82,
               "total": null
             },
             "3M": {
-              "price": -5.5,
+              "price": -4.05,
               "total": null
             },
             "6M": {
-              "price": -1.9,
+              "price": 0.2,
               "total": null
             },
             "YTD": {
-              "price": 6.9,
+              "price": 7.74,
               "total": null
             },
             "1Y": {
-              "price": 6.31,
-              "total": 7.42
+              "price": 6.76,
+              "total": 7.88
             },
             "DD_52WH": {
-              "price": -6.3,
+              "price": -5.56,
               "total": null
             },
             "UP_52WL": {
-              "price": 15.16,
+              "price": 16.06,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 30,
-            "sma25": 394.48,
-            "sma75": 409.72,
-            "rsi": 51.9,
+            "days_since_cross": 31,
+            "sma25": 394.55,
+            "sma75": 409.5,
+            "rsi": 54.4,
             "rsi_state": "neutral"
           }
         },
@@ -357,52 +357,52 @@
           "ticker": "IWM",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": -0.75,
+              "price": 0.45,
               "total": null
             },
             "1W": {
-              "price": 3.51,
+              "price": 3.18,
               "total": null
             },
             "1M": {
-              "price": 3.5,
+              "price": 0.39,
               "total": null
             },
             "3M": {
-              "price": -7.53,
+              "price": -5.37,
               "total": null
             },
             "6M": {
-              "price": -10.93,
+              "price": -9.67,
               "total": null
             },
             "YTD": {
-              "price": 7.89,
+              "price": 8.37,
               "total": null
             },
             "1Y": {
-              "price": 4.73,
-              "total": 5.87
+              "price": 5.83,
+              "total": 6.98
             },
             "DD_52WH": {
-              "price": -12.95,
+              "price": -12.56,
               "total": null
             },
             "UP_52WL": {
-              "price": 10.84,
+              "price": 11.34,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 66,
-            "sma25": 267.87,
-            "sma75": 276.16,
-            "rsi": 45.8,
+            "days_since_cross": 67,
+            "sma25": 267.78,
+            "sma75": 275.79,
+            "rsi": 47.4,
             "rsi_state": "neutral"
           }
         },
@@ -411,52 +411,52 @@
           "ticker": "IWV",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": -0.41,
+              "price": 0.78,
               "total": null
             },
             "1W": {
-              "price": 5.85,
+              "price": 5.65,
               "total": null
             },
             "1M": {
-              "price": 5.43,
+              "price": 1.74,
               "total": null
             },
             "3M": {
-              "price": -5.56,
+              "price": -4.06,
               "total": null
             },
             "6M": {
-              "price": -2.28,
+              "price": -0.22,
               "total": null
             },
             "YTD": {
-              "price": 7.05,
+              "price": 7.88,
               "total": null
             },
             "1Y": {
-              "price": 6.32,
-              "total": 7.39
+              "price": 6.79,
+              "total": 7.87
             },
             "DD_52WH": {
-              "price": -6.51,
+              "price": -5.78,
               "total": null
             },
             "UP_52WL": {
-              "price": 15.05,
+              "price": 15.95,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 31,
-            "sma25": 409.53,
-            "sma75": 425.2,
-            "rsi": 51.7,
+            "days_since_cross": 32,
+            "sma25": 409.59,
+            "sma75": 424.95,
+            "rsi": 54.2,
             "rsi_state": "neutral"
           }
         },
@@ -465,52 +465,52 @@
           "ticker": "IVW",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": -1.06,
+              "price": 1.02,
               "total": null
             },
             "1W": {
-              "price": 7.66,
+              "price": 6.98,
               "total": null
             },
             "1M": {
-              "price": 8.27,
+              "price": 2.3,
               "total": null
             },
             "3M": {
-              "price": -10.8,
+              "price": -9.04,
               "total": null
             },
             "6M": {
-              "price": -6.45,
+              "price": -3.25,
               "total": null
             },
             "YTD": {
-              "price": 3.89,
+              "price": 4.95,
               "total": null
             },
             "1Y": {
-              "price": 3.55,
-              "total": 3.97
+              "price": 3.76,
+              "total": 4.18
             },
             "DD_52WH": {
-              "price": -12.36,
+              "price": -11.47,
               "total": null
             },
             "UP_52WL": {
-              "price": 17.8,
+              "price": 19.0,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 31,
-            "sma25": 125.12,
-            "sma75": 134.47,
-            "rsi": 52.4,
+            "days_since_cross": 32,
+            "sma25": 125.18,
+            "sma75": 134.33,
+            "rsi": 54.6,
             "rsi_state": "neutral"
           }
         },
@@ -627,52 +627,52 @@
           "ticker": "IVE",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": 0.22,
+              "price": 0.6,
               "total": null
             },
             "1W": {
-              "price": 4.43,
+              "price": 4.6,
               "total": null
             },
             "1M": {
-              "price": 2.63,
+              "price": 0.87,
               "total": null
             },
             "3M": {
-              "price": 0.26,
+              "price": 1.38,
               "total": null
             },
             "6M": {
-              "price": 3.04,
+              "price": 3.94,
               "total": null
             },
             "YTD": {
-              "price": 10.21,
+              "price": 10.87,
               "total": null
             },
             "1Y": {
-              "price": 9.64,
-              "total": 11.53
+              "price": 10.24,
+              "total": 12.14
             },
             "DD_52WH": {
-              "price": -3.94,
+              "price": -3.36,
               "total": null
             },
             "UP_52WL": {
-              "price": 12.6,
+              "price": 13.28,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 3,
-            "sma25": 233.95,
+            "days_since_cross": 4,
+            "sma25": 233.89,
             "sma75": 234.89,
-            "rsi": 49.9,
+            "rsi": 52.5,
             "rsi_state": "neutral"
           }
         },
@@ -681,52 +681,52 @@
           "ticker": "IJJ",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": 0.05,
+              "price": 0.61,
               "total": null
             },
             "1W": {
-              "price": 3.13,
+              "price": 3.08,
               "total": null
             },
             "1M": {
-              "price": -0.33,
+              "price": -2.21,
               "total": null
             },
             "3M": {
-              "price": -3.26,
+              "price": -1.99,
               "total": null
             },
             "6M": {
-              "price": -5.53,
+              "price": -4.58,
               "total": null
             },
             "YTD": {
-              "price": 4.1,
+              "price": 4.74,
               "total": null
             },
             "1Y": {
-              "price": 2.2,
-              "total": 4.01
+              "price": 3.29,
+              "total": 5.12
             },
             "DD_52WH": {
-              "price": -9.68,
+              "price": -9.13,
               "total": null
             },
             "UP_52WL": {
-              "price": 6.96,
+              "price": 7.61,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 5,
-            "sma25": 140.4,
-            "sma75": 142.09,
-            "rsi": 41.2,
+            "days_since_cross": 6,
+            "sma25": 140.21,
+            "sma75": 141.97,
+            "rsi": 44.0,
             "rsi_state": "neutral"
           }
         },
@@ -735,52 +735,52 @@
           "ticker": "IJS",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": -0.37,
+              "price": 0.49,
               "total": null
             },
             "1W": {
-              "price": 3.77,
+              "price": 3.42,
               "total": null
             },
             "1M": {
-              "price": -1.37,
+              "price": -3.47,
               "total": null
             },
             "3M": {
-              "price": -6.83,
+              "price": -5.28,
               "total": null
             },
             "6M": {
-              "price": -7.72,
+              "price": -7.06,
               "total": null
             },
             "YTD": {
-              "price": 7.93,
+              "price": 8.46,
               "total": null
             },
             "1Y": {
-              "price": 5.99,
-              "total": 7.74
+              "price": 7.2,
+              "total": 8.96
             },
             "DD_52WH": {
-              "price": -12.75,
+              "price": -12.33,
               "total": null
             },
             "UP_52WL": {
-              "price": 7.93,
+              "price": 8.46,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 64,
-            "sma25": 126.25,
-            "sma75": 129.75,
-            "rsi": 40.5,
+            "days_since_cross": 65,
+            "sma25": 126.0,
+            "sma75": 129.58,
+            "rsi": 42.5,
             "rsi_state": "neutral"
           }
         },
@@ -789,52 +789,52 @@
           "ticker": "SCHD",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": 0.44,
+              "price": 0.5,
               "total": null
             },
             "1W": {
-              "price": 3.93,
+              "price": 4.04,
               "total": null
             },
             "1M": {
-              "price": 1.18,
+              "price": 0.35,
               "total": null
             },
             "3M": {
-              "price": 1.78,
+              "price": 3.7,
               "total": null
             },
             "6M": {
-              "price": 7.68,
+              "price": 7.78,
               "total": null
             },
             "YTD": {
-              "price": 25.19,
+              "price": 25.81,
               "total": null
             },
             "1Y": {
-              "price": 24.33,
-              "total": 28.4
+              "price": 25.31,
+              "total": 29.41
             },
             "DD_52WH": {
-              "price": -5.16,
+              "price": -4.69,
               "total": null
             },
             "UP_52WL": {
-              "price": 25.19,
+              "price": 25.81,
               "total": null
             }
           },
           "momentum": {
             "cross": "golden",
-            "days_since_cross": 34,
-            "sma25": 34.68,
+            "days_since_cross": 35,
+            "sma25": 34.64,
             "sma75": 34.43,
-            "rsi": 47.2,
+            "rsi": 49.3,
             "rsi_state": "neutral"
           }
         },
@@ -843,52 +843,52 @@
           "ticker": "RSP",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": -0.13,
+              "price": 0.72,
               "total": null
             },
             "1W": {
-              "price": 3.41,
+              "price": 3.4,
               "total": null
             },
             "1M": {
-              "price": 3.41,
+              "price": 1.52,
               "total": null
             },
             "3M": {
-              "price": 0.81,
+              "price": 2.25,
               "total": null
             },
             "6M": {
-              "price": 2.34,
+              "price": 3.43,
               "total": null
             },
             "YTD": {
-              "price": 11.99,
+              "price": 12.79,
               "total": null
             },
             "1Y": {
-              "price": 10.84,
-              "total": 12.59
+              "price": 11.9,
+              "total": 13.66
             },
             "DD_52WH": {
-              "price": -3.94,
+              "price": -3.26,
               "total": null
             },
             "UP_52WL": {
-              "price": 14.06,
+              "price": 14.88,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 1,
-            "sma25": 214.73,
-            "sma75": 214.9,
-            "rsi": 49.3,
+            "days_since_cross": 2,
+            "sma25": 214.74,
+            "sma75": 214.89,
+            "rsi": 52.5,
             "rsi_state": "neutral"
           }
         },
@@ -897,52 +897,52 @@
           "ticker": "MTUM",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": -1.11,
+              "price": 0.99,
               "total": null
             },
             "1W": {
-              "price": 6.38,
+              "price": 4.57,
               "total": null
             },
             "1M": {
-              "price": 10.45,
+              "price": 5.15,
               "total": null
             },
             "3M": {
-              "price": -16.24,
+              "price": -15.15,
               "total": null
             },
             "6M": {
-              "price": -22.87,
+              "price": -18.45,
               "total": null
             },
             "YTD": {
-              "price": 6.38,
+              "price": 7.43,
               "total": null
             },
             "1Y": {
-              "price": 5.09,
-              "total": 5.93
+              "price": 5.74,
+              "total": 6.59
             },
             "DD_52WH": {
-              "price": -22.87,
+              "price": -22.1,
               "total": null
             },
             "UP_52WL": {
-              "price": 15.39,
+              "price": 16.53,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 35,
-            "sma25": 64.89,
-            "sma75": 71.51,
-            "rsi": 51.3,
+            "days_since_cross": 36,
+            "sma25": 64.96,
+            "sma75": 71.37,
+            "rsi": 53.3,
             "rsi_state": "neutral"
           }
         },
@@ -951,52 +951,52 @@
           "ticker": "USMV",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": 0.23,
+              "price": 0.53,
               "total": null
             },
             "1W": {
-              "price": 3.92,
+              "price": 4.0,
               "total": null
             },
             "1M": {
-              "price": 3.66,
+              "price": 1.99,
               "total": null
             },
             "3M": {
-              "price": 2.91,
+              "price": 3.74,
               "total": null
             },
             "6M": {
-              "price": 7.97,
+              "price": 8.23,
               "total": null
             },
             "YTD": {
-              "price": 8.1,
+              "price": 8.68,
               "total": null
             },
             "1Y": {
-              "price": 7.45,
-              "total": 9.03
+              "price": 8.0,
+              "total": 9.58
             },
             "DD_52WH": {
-              "price": -2.59,
+              "price": -2.08,
               "total": null
             },
             "UP_52WL": {
-              "price": 11.71,
+              "price": 12.3,
               "total": null
             }
           },
           "momentum": {
             "cross": "golden",
-            "days_since_cross": 44,
-            "sma25": 101.23,
-            "sma75": 100.97,
-            "rsi": 52.4,
+            "days_since_cross": 45,
+            "sma25": 101.25,
+            "sma75": 101.01,
+            "rsi": 54.8,
             "rsi_state": "neutral"
           }
         }
@@ -1022,52 +1022,52 @@
           "ticker": "XLY",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": 0.46,
+              "price": 0.26,
               "total": null
             },
             "1W": {
-              "price": 3.89,
+              "price": 4.46,
               "total": null
             },
             "1M": {
-              "price": 5.0,
+              "price": 1.25,
               "total": null
             },
             "3M": {
-              "price": 5.12,
+              "price": 7.0,
               "total": null
             },
             "6M": {
-              "price": 2.73,
+              "price": 4.07,
               "total": null
             },
             "YTD": {
-              "price": -1.11,
+              "price": -0.85,
               "total": null
             },
             "1Y": {
-              "price": -3.48,
-              "total": -2.66
+              "price": -3.09,
+              "total": -2.27
             },
             "DD_52WH": {
-              "price": -5.17,
+              "price": -4.92,
               "total": null
             },
             "UP_52WL": {
-              "price": 11.75,
+              "price": 12.05,
               "total": null
             }
           },
           "momentum": {
             "cross": "golden",
-            "days_since_cross": 31,
-            "sma25": 117.3,
-            "sma75": 115.03,
-            "rsi": 53.6,
+            "days_since_cross": 32,
+            "sma25": 117.35,
+            "sma75": 115.09,
+            "rsi": 54.5,
             "rsi_state": "neutral"
           }
         },
@@ -1076,52 +1076,52 @@
           "ticker": "XLP",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": 0.8,
+              "price": 0.47,
               "total": null
             },
             "1W": {
-              "price": 0.07,
+              "price": 0.74,
               "total": null
             },
             "1M": {
-              "price": -2.76,
+              "price": -2.22,
               "total": null
             },
             "3M": {
-              "price": 6.32,
+              "price": 7.21,
               "total": null
             },
             "6M": {
-              "price": 7.03,
+              "price": 5.55,
               "total": null
             },
             "YTD": {
-              "price": 13.23,
+              "price": 13.76,
               "total": null
             },
             "1Y": {
-              "price": 12.94,
-              "total": 16.28
+              "price": 14.01,
+              "total": 17.38
             },
             "DD_52WH": {
-              "price": -5.09,
+              "price": -4.65,
               "total": null
             },
             "UP_52WL": {
-              "price": 14.8,
+              "price": 15.34,
               "total": null
             }
           },
           "momentum": {
             "cross": "golden",
-            "days_since_cross": 36,
-            "sma25": 90.4,
-            "sma75": 87.34,
-            "rsi": 42.1,
+            "days_since_cross": 37,
+            "sma25": 90.28,
+            "sma75": 87.4,
+            "rsi": 44.3,
             "rsi_state": "neutral"
           }
         },
@@ -1130,52 +1130,52 @@
           "ticker": "XLE",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": 1.49,
+              "price": 0.15,
               "total": null
             },
             "1W": {
-              "price": 7.88,
+              "price": 7.61,
               "total": null
             },
             "1M": {
-              "price": 1.55,
+              "price": 2.79,
               "total": null
             },
             "3M": {
-              "price": -0.53,
+              "price": -1.33,
               "total": null
             },
             "6M": {
-              "price": 13.67,
+              "price": 13.0,
               "total": null
             },
             "YTD": {
-              "price": 37.44,
+              "price": 37.64,
               "total": null
             },
             "1Y": {
-              "price": 39.0,
-              "total": 42.7
+              "price": 38.29,
+              "total": 41.97
             },
             "DD_52WH": {
-              "price": -12.24,
+              "price": -12.11,
               "total": null
             },
             "UP_52WL": {
-              "price": 39.03,
+              "price": 39.23,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 16,
-            "sma25": 61.02,
-            "sma75": 63.66,
-            "rsi": 50.8,
+            "days_since_cross": 17,
+            "sma25": 60.94,
+            "sma75": 63.61,
+            "rsi": 51.2,
             "rsi_state": "neutral"
           }
         },
@@ -1184,52 +1184,52 @@
           "ticker": "XLF",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": 0.55,
+              "price": 0.49,
               "total": null
             },
             "1W": {
-              "price": 4.62,
+              "price": 4.42,
               "total": null
             },
             "1M": {
-              "price": 1.25,
+              "price": -0.23,
               "total": null
             },
             "3M": {
-              "price": 0.82,
+              "price": 1.8,
               "total": null
             },
             "6M": {
-              "price": 2.89,
+              "price": 3.04,
               "total": null
             },
             "YTD": {
-              "price": 0.88,
+              "price": 1.37,
               "total": null
             },
             "1Y": {
-              "price": -0.13,
-              "total": 1.49
+              "price": 0.16,
+              "total": 1.78
             },
             "DD_52WH": {
-              "price": -6.67,
+              "price": -6.22,
               "total": null
             },
             "UP_52WL": {
-              "price": 15.56,
+              "price": 16.13,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 2,
-            "sma25": 55.59,
-            "sma75": 55.84,
-            "rsi": 48.3,
+            "days_since_cross": 3,
+            "sma25": 55.53,
+            "sma75": 55.82,
+            "rsi": 50.3,
             "rsi_state": "neutral"
           }
         },
@@ -1238,52 +1238,52 @@
           "ticker": "XLV",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": 0.27,
+              "price": 0.68,
               "total": null
             },
             "1W": {
-              "price": 1.51,
+              "price": 1.94,
               "total": null
             },
             "1M": {
-              "price": 0.73,
+              "price": 0.19,
               "total": null
             },
             "3M": {
-              "price": 5.09,
+              "price": 6.49,
               "total": null
             },
             "6M": {
-              "price": 18.98,
+              "price": 18.12,
               "total": null
             },
             "YTD": {
-              "price": 15.34,
+              "price": 16.12,
               "total": null
             },
             "1Y": {
-              "price": 14.96,
-              "total": 16.86
+              "price": 15.98,
+              "total": 17.89
             },
             "DD_52WH": {
-              "price": -5.86,
+              "price": -5.22,
               "total": null
             },
             "UP_52WL": {
-              "price": 24.99,
+              "price": 25.85,
               "total": null
             }
           },
           "momentum": {
             "cross": "golden",
-            "days_since_cross": 133,
-            "sma25": 181.02,
-            "sma75": 177.25,
-            "rsi": 44.6,
+            "days_since_cross": 134,
+            "sma25": 180.8,
+            "sma75": 177.42,
+            "rsi": 48.1,
             "rsi_state": "neutral"
           }
         },
@@ -1292,52 +1292,52 @@
           "ticker": "XLI",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": -0.19,
+              "price": 1.28,
               "total": null
             },
             "1W": {
-              "price": 4.55,
+              "price": 5.28,
               "total": null
             },
             "1M": {
-              "price": 6.44,
+              "price": 3.75,
               "total": null
             },
             "3M": {
-              "price": -2.25,
+              "price": -0.9,
               "total": null
             },
             "6M": {
-              "price": -8.45,
+              "price": -5.38,
               "total": null
             },
             "YTD": {
-              "price": 7.3,
+              "price": 8.67,
               "total": null
             },
             "1Y": {
-              "price": 5.98,
-              "total": 7.18
+              "price": 7.38,
+              "total": 8.59
             },
             "DD_52WH": {
-              "price": -10.76,
+              "price": -9.62,
               "total": null
             },
             "UP_52WL": {
-              "price": 7.3,
+              "price": 8.67,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 71,
-            "sma25": 164.92,
-            "sma75": 167.48,
-            "rsi": 51.8,
+            "days_since_cross": 72,
+            "sma25": 165.07,
+            "sma75": 167.41,
+            "rsi": 55.5,
             "rsi_state": "neutral"
           }
         },
@@ -1346,52 +1346,52 @@
           "ticker": "XLB",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": 0.08,
+              "price": 0.86,
               "total": null
             },
             "1W": {
-              "price": 1.85,
+              "price": 2.86,
               "total": null
             },
             "1M": {
-              "price": 1.14,
+              "price": -1.18,
               "total": null
             },
             "3M": {
-              "price": -3.25,
+              "price": -1.93,
               "total": null
             },
             "6M": {
-              "price": -5.29,
+              "price": -3.07,
               "total": null
             },
             "YTD": {
-              "price": 7.81,
+              "price": 8.73,
               "total": null
             },
             "1Y": {
-              "price": 7.05,
-              "total": 9.32
+              "price": 7.78,
+              "total": 10.07
             },
             "DD_52WH": {
-              "price": -9.29,
+              "price": -8.52,
               "total": null
             },
             "UP_52WL": {
-              "price": 7.81,
+              "price": 8.73,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 4,
-            "sma25": 50.27,
-            "sma75": 50.69,
-            "rsi": 41.0,
+            "days_since_cross": 5,
+            "sma25": 50.21,
+            "sma75": 50.66,
+            "rsi": 44.3,
             "rsi_state": "neutral"
           }
         },
@@ -1400,52 +1400,52 @@
           "ticker": "XLK",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": -2.28,
+              "price": 1.26,
               "total": null
             },
             "1W": {
-              "price": 8.38,
+              "price": 6.56,
               "total": null
             },
             "1M": {
-              "price": 10.56,
+              "price": 2.73,
               "total": null
             },
             "3M": {
-              "price": -16.06,
+              "price": -14.61,
               "total": null
             },
             "6M": {
-              "price": -14.26,
+              "price": -9.44,
               "total": null
             },
             "YTD": {
-              "price": 14.43,
+              "price": 15.86,
               "total": null
             },
             "1Y": {
-              "price": 13.49,
-              "total": 14.07
+              "price": 14.29,
+              "total": 14.88
             },
             "DD_52WH": {
-              "price": -18.45,
+              "price": -17.42,
               "total": null
             },
             "UP_52WL": {
-              "price": 29.21,
+              "price": 30.83,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 30,
-            "sma25": 160.33,
-            "sma75": 177.88,
-            "rsi": 51.2,
+            "days_since_cross": 31,
+            "sma25": 160.47,
+            "sma75": 177.6,
+            "rsi": 53.2,
             "rsi_state": "neutral"
           }
         },
@@ -1454,52 +1454,52 @@
           "ticker": "XLC",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": 0.87,
+              "price": 0.34,
               "total": null
             },
             "1W": {
-              "price": 7.61,
+              "price": 7.19,
               "total": null
             },
             "1M": {
-              "price": 16.2,
+              "price": 12.57,
               "total": null
             },
             "3M": {
-              "price": 2.38,
+              "price": 3.61,
               "total": null
             },
             "6M": {
-              "price": 8.77,
+              "price": 8.72,
               "total": null
             },
             "YTD": {
-              "price": -1.27,
+              "price": -0.93,
               "total": null
             },
             "1Y": {
-              "price": -0.37,
-              "total": 0.87
+              "price": -0.66,
+              "total": 0.58
             },
             "DD_52WH": {
-              "price": -3.21,
+              "price": -2.88,
               "total": null
             },
             "UP_52WL": {
-              "price": 16.35,
+              "price": 16.74,
               "total": null
             }
           },
           "momentum": {
-            "cross": "dead",
-            "days_since_cross": 41,
-            "sma25": 108.71,
-            "sma75": 109.09,
-            "rsi": 66.6,
+            "cross": "golden",
+            "days_since_cross": 0,
+            "sma25": 109.16,
+            "sma75": 109.16,
+            "rsi": 67.3,
             "rsi_state": "neutral"
           }
         },
@@ -1508,52 +1508,52 @@
           "ticker": "XLU",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": 0.58,
+              "price": 0.6,
               "total": null
             },
             "1W": {
-              "price": 2.86,
+              "price": 3.31,
               "total": null
             },
             "1M": {
-              "price": 0.94,
+              "price": 0.07,
               "total": null
             },
             "3M": {
-              "price": 6.32,
+              "price": 9.06,
               "total": null
             },
             "6M": {
-              "price": -3.64,
+              "price": -3.82,
               "total": null
             },
             "YTD": {
-              "price": 0.94,
+              "price": 1.55,
               "total": null
             },
             "1Y": {
-              "price": 1.46,
-              "total": 4.43
+              "price": 1.71,
+              "total": 4.69
             },
             "DD_52WH": {
-              "price": -9.72,
+              "price": -9.18,
               "total": null
             },
             "UP_52WL": {
-              "price": 9.78,
+              "price": 10.45,
               "total": null
             }
           },
           "momentum": {
             "cross": "golden",
-            "days_since_cross": 29,
-            "sma25": 43.27,
+            "days_since_cross": 30,
+            "sma25": 43.26,
             "sma75": 42.36,
-            "rsi": 50.3,
+            "rsi": 53.1,
             "rsi_state": "neutral"
           }
         },
@@ -1562,52 +1562,52 @@
           "ticker": "XLRE",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": 0.68,
+              "price": 0.9,
               "total": null
             },
             "1W": {
-              "price": 1.68,
+              "price": 2.01,
               "total": null
             },
             "1M": {
-              "price": 4.19,
+              "price": 4.06,
               "total": null
             },
             "3M": {
-              "price": 4.09,
+              "price": 6.69,
               "total": null
             },
             "6M": {
-              "price": 0.5,
+              "price": 0.0,
               "total": null
             },
             "YTD": {
-              "price": 9.64,
+              "price": 10.63,
               "total": null
             },
             "1Y": {
-              "price": 10.08,
-              "total": 13.83
+              "price": 11.1,
+              "total": 14.88
             },
             "DD_52WH": {
-              "price": -3.85,
+              "price": -2.98,
               "total": null
             },
             "UP_52WL": {
-              "price": 10.57,
+              "price": 11.57,
               "total": null
             }
           },
           "momentum": {
             "cross": "golden",
-            "days_since_cross": 23,
-            "sma25": 43.72,
-            "sma75": 42.97,
-            "rsi": 56.1,
+            "days_since_cross": 24,
+            "sma25": 43.77,
+            "sma75": 42.98,
+            "rsi": 60.3,
             "rsi_state": "neutral"
           }
         }
@@ -1622,52 +1622,52 @@
           "ticker": "DBC",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": 0.67,
+              "price": -0.73,
               "total": null
             },
             "1W": {
-              "price": 0.88,
+              "price": -0.59,
               "total": null
             },
             "1M": {
-              "price": -2.29,
+              "price": -2.3,
               "total": null
             },
             "3M": {
-              "price": -11.68,
+              "price": -13.5,
               "total": null
             },
             "6M": {
-              "price": 4.52,
+              "price": 4.87,
               "total": null
             },
             "YTD": {
-              "price": 28.13,
+              "price": 27.19,
               "total": null
             },
             "1Y": {
-              "price": 27.96,
-              "total": 27.96
+              "price": 25.62,
+              "total": 25.62
             },
             "DD_52WH": {
-              "price": -15.98,
+              "price": -16.6,
               "total": null
             },
             "UP_52WL": {
-              "price": 28.13,
+              "price": 27.19,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 21,
-            "sma25": 29.3,
-            "sma75": 31.57,
-            "rsi": 37.9,
+            "days_since_cross": 22,
+            "sma25": 29.23,
+            "sma75": 31.52,
+            "rsi": 35.9,
             "rsi_state": "neutral"
           }
         },
@@ -1676,52 +1676,52 @@
           "ticker": "DBE",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": 2.62,
+              "price": -2.52,
               "total": null
             },
             "1W": {
-              "price": 6.14,
+              "price": 0.43,
               "total": null
             },
             "1M": {
-              "price": -2.15,
+              "price": -0.58,
               "total": null
             },
             "3M": {
-              "price": -6.03,
+              "price": -11.43,
               "total": null
             },
             "6M": {
-              "price": 24.5,
+              "price": 22.13,
               "total": null
             },
             "YTD": {
-              "price": 92.84,
+              "price": 87.98,
               "total": null
             },
             "1Y": {
-              "price": 91.75,
-              "total": 91.75
+              "price": 84.29,
+              "total": 84.29
             },
             "DD_52WH": {
-              "price": -17.87,
+              "price": -19.94,
               "total": null
             },
             "UP_52WL": {
-              "price": 96.44,
+              "price": 91.49,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 16,
-            "sma25": 33.69,
-            "sma75": 36.34,
-            "rsi": 47.8,
+            "days_since_cross": 17,
+            "sma25": 33.62,
+            "sma75": 36.31,
+            "rsi": 43.1,
             "rsi_state": "neutral"
           }
         },
@@ -1730,52 +1730,52 @@
           "ticker": "UNG",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": 1.38,
+              "price": 0.39,
               "total": null
             },
             "1W": {
-              "price": -4.98,
+              "price": -5.39,
               "total": null
             },
             "1M": {
-              "price": -2.37,
+              "price": 4.97,
               "total": null
             },
             "3M": {
-              "price": -5.06,
+              "price": -4.78,
               "total": null
             },
             "6M": {
-              "price": -12.4,
+              "price": -10.0,
               "total": null
             },
             "YTD": {
-              "price": -15.91,
+              "price": -15.58,
               "total": null
             },
             "1Y": {
-              "price": -13.0,
-              "total": -13.0
+              "price": -19.77,
+              "total": -19.77
             },
             "DD_52WH": {
-              "price": -38.99,
+              "price": -38.76,
               "total": null
             },
             "UP_52WL": {
-              "price": 14.56,
+              "price": 15.0,
               "total": null
             }
           },
           "momentum": {
             "cross": "golden",
-            "days_since_cross": 3,
-            "sma25": 10.32,
+            "days_since_cross": 4,
+            "sma25": 10.33,
             "sma75": 10.29,
-            "rsi": 49.7,
+            "rsi": 50.3,
             "rsi_state": "neutral"
           }
         },
@@ -1784,52 +1784,52 @@
           "ticker": "GLD",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": -0.49,
+              "price": 0.49,
               "total": null
             },
             "1W": {
-              "price": -2.79,
+              "price": -1.13,
               "total": null
             },
             "1M": {
-              "price": 2.11,
+              "price": -0.51,
               "total": null
             },
             "3M": {
-              "price": -17.59,
+              "price": -15.67,
               "total": null
             },
             "6M": {
-              "price": -14.28,
+              "price": -12.19,
               "total": null
             },
             "YTD": {
-              "price": -16.81,
+              "price": -16.4,
               "total": null
             },
             "1Y": {
-              "price": -19.24,
-              "total": -19.24
+              "price": -19.9,
+              "total": -19.9
             },
             "DD_52WH": {
-              "price": -33.52,
+              "price": -33.19,
               "total": null
             },
             "UP_52WL": {
-              "price": 2.11,
+              "price": 2.61,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 49,
-            "sma25": 337.05,
-            "sma75": 365.57,
-            "rsi": 39.9,
+            "days_since_cross": 50,
+            "sma25": 336.21,
+            "sma75": 364.66,
+            "rsi": 41.4,
             "rsi_state": "neutral"
           }
         },
@@ -1838,52 +1838,52 @@
           "ticker": "SLV",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": -1.27,
+              "price": 1.18,
               "total": null
             },
             "1W": {
-              "price": -3.01,
+              "price": -1.02,
               "total": null
             },
             "1M": {
-              "price": 1.22,
+              "price": -2.7,
               "total": null
             },
             "3M": {
-              "price": -38.38,
+              "price": -34.9,
               "total": null
             },
             "6M": {
-              "price": -36.48,
+              "price": -32.07,
               "total": null
             },
             "YTD": {
-              "price": -41.91,
+              "price": -41.23,
               "total": null
             },
             "1Y": {
-              "price": -40.1,
-              "total": -40.1
+              "price": -41.61,
+              "total": -41.61
             },
             "DD_52WH": {
-              "price": -64.56,
+              "price": -64.15,
               "total": null
             },
             "UP_52WL": {
-              "price": 1.57,
+              "price": 2.77,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 48,
-            "sma25": 39.36,
-            "sma75": 48.13,
-            "rsi": 37.9,
+            "days_since_cross": 49,
+            "sma25": 39.17,
+            "sma75": 47.85,
+            "rsi": 39.9,
             "rsi_state": "neutral"
           }
         },
@@ -1892,39 +1892,39 @@
           "ticker": "DBB",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": -0.75,
+              "price": -0.28,
               "total": null
             },
             "1W": {
-              "price": -1.76,
+              "price": -1.95,
               "total": null
             },
             "1M": {
-              "price": -5.32,
+              "price": -7.21,
               "total": null
             },
             "3M": {
-              "price": -19.11,
+              "price": -18.21,
               "total": null
             },
             "6M": {
-              "price": -16.13,
+              "price": -13.73,
               "total": null
             },
             "YTD": {
-              "price": -7.72,
+              "price": -7.98,
               "total": null
             },
             "1Y": {
-              "price": -4.29,
-              "total": -4.29
+              "price": -5.55,
+              "total": -5.55
             },
             "DD_52WH": {
-              "price": -20.5,
+              "price": -20.73,
               "total": null
             },
             "UP_52WL": {
@@ -1934,10 +1934,10 @@
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 41,
-            "sma25": 22.28,
-            "sma75": 24.16,
-            "rsi": 30.9,
+            "days_since_cross": 42,
+            "sma25": 22.17,
+            "sma75": 24.09,
+            "rsi": 30.3,
             "rsi_state": "neutral"
           }
         },
@@ -1946,52 +1946,52 @@
           "ticker": "DBA",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": -0.74,
+              "price": 0.94,
               "total": null
             },
             "1W": {
-              "price": -1.43,
+              "price": 0.19,
               "total": null
             },
             "1M": {
-              "price": -2.14,
+              "price": -1.56,
               "total": null
             },
             "3M": {
-              "price": -10.37,
+              "price": -9.53,
               "total": null
             },
             "6M": {
-              "price": -3.98,
+              "price": -2.89,
               "total": null
             },
             "YTD": {
-              "price": 0.27,
+              "price": 1.21,
               "total": null
             },
             "1Y": {
-              "price": 0.59,
-              "total": 0.59
+              "price": 1.37,
+              "total": 1.37
             },
             "DD_52WH": {
-              "price": -13.22,
+              "price": -12.41,
               "total": null
             },
             "UP_52WL": {
-              "price": 0.59,
+              "price": 1.37,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 39,
-            "sma25": 26.25,
-            "sma75": 27.34,
-            "rsi": 33.5,
+            "days_since_cross": 40,
+            "sma25": 26.22,
+            "sma75": 27.29,
+            "rsi": 40.2,
             "rsi_state": "neutral"
           }
         }
@@ -2006,52 +2006,52 @@
           "ticker": "SHY",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": 0.02,
+              "price": 0.01,
               "total": null
             },
             "1W": {
-              "price": -0.53,
+              "price": -0.52,
               "total": null
             },
             "1M": {
-              "price": -0.66,
+              "price": -0.6,
               "total": null
             },
             "3M": {
-              "price": -0.31,
+              "price": -0.05,
               "total": null
             },
             "6M": {
-              "price": -1.03,
+              "price": -1.09,
               "total": null
             },
             "YTD": {
-              "price": -2.11,
+              "price": -2.1,
               "total": null
             },
             "1Y": {
-              "price": -1.99,
-              "total": 1.6
+              "price": -1.94,
+              "total": 1.66
             },
             "DD_52WH": {
-              "price": -2.54,
+              "price": -2.52,
               "total": null
             },
             "UP_52WL": {
-              "price": 0.02,
+              "price": 0.04,
               "total": null
             }
           },
           "momentum": {
             "cross": "golden",
-            "days_since_cross": 3,
-            "sma25": 81.35,
-            "sma75": 81.33,
-            "rsi": 37.7,
+            "days_since_cross": 4,
+            "sma25": 81.34,
+            "sma75": 81.32,
+            "rsi": 38.3,
             "rsi_state": "neutral"
           }
         },
@@ -2060,15 +2060,15 @@
           "ticker": "IEF",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": 0.04,
+              "price": -0.01,
               "total": null
             },
             "1W": {
-              "price": -1.53,
+              "price": -1.13,
               "total": null
             },
             "1M": {
@@ -2076,36 +2076,36 @@
               "total": null
             },
             "3M": {
-              "price": -0.44,
+              "price": 0.62,
               "total": null
             },
             "6M": {
-              "price": -3.45,
+              "price": -3.58,
               "total": null
             },
             "YTD": {
-              "price": -5.62,
+              "price": -5.63,
               "total": null
             },
             "1Y": {
-              "price": -5.6,
-              "total": -1.72
+              "price": -5.57,
+              "total": -1.69
             },
             "DD_52WH": {
-              "price": -7.38,
+              "price": -7.39,
               "total": null
             },
             "UP_52WL": {
-              "price": 2.07,
+              "price": 2.06,
               "total": null
             }
           },
           "momentum": {
             "cross": "golden",
-            "days_since_cross": 18,
-            "sma25": 91.21,
-            "sma75": 90.76,
-            "rsi": 44.3,
+            "days_since_cross": 19,
+            "sma25": 91.23,
+            "sma75": 90.74,
+            "rsi": 44.2,
             "rsi_state": "neutral"
           }
         },
@@ -2114,52 +2114,52 @@
           "ticker": "TLT",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": -0.13,
+              "price": 0.01,
               "total": null
             },
             "1W": {
-              "price": -2.98,
+              "price": -2.14,
               "total": null
             },
             "1M": {
-              "price": -1.93,
+              "price": -2.2,
               "total": null
             },
             "3M": {
-              "price": -2.29,
+              "price": -0.71,
               "total": null
             },
             "6M": {
-              "price": -7.21,
+              "price": -7.32,
               "total": null
             },
             "YTD": {
-              "price": -8.35,
+              "price": -8.34,
               "total": null
             },
             "1Y": {
-              "price": -8.56,
-              "total": -4.21
+              "price": -8.7,
+              "total": -4.35
             },
             "DD_52WH": {
-              "price": -12.05,
+              "price": -12.03,
               "total": null
             },
             "UP_52WL": {
-              "price": 3.59,
+              "price": 3.61,
               "total": null
             }
           },
           "momentum": {
             "cross": "golden",
-            "days_since_cross": 22,
-            "sma25": 80.89,
-            "sma75": 80.4,
-            "rsi": 41.6,
+            "days_since_cross": 23,
+            "sma25": 80.91,
+            "sma75": 80.37,
+            "rsi": 41.7,
             "rsi_state": "neutral"
           }
         },
@@ -2168,52 +2168,52 @@
           "ticker": "AGG",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": 0.0,
+              "price": 0.05,
               "total": null
             },
             "1W": {
-              "price": -1.18,
+              "price": -0.84,
               "total": null
             },
             "1M": {
-              "price": -0.85,
+              "price": -0.89,
               "total": null
             },
             "3M": {
-              "price": -0.96,
+              "price": -0.03,
               "total": null
             },
             "6M": {
-              "price": -3.35,
+              "price": -3.37,
               "total": null
             },
             "YTD": {
-              "price": -4.56,
+              "price": -4.51,
               "total": null
             },
             "1Y": {
-              "price": -4.48,
-              "total": -0.46
+              "price": -4.43,
+              "total": -0.41
             },
             "DD_52WH": {
-              "price": -5.99,
+              "price": -5.94,
               "total": null
             },
             "UP_52WL": {
-              "price": 1.27,
+              "price": 1.33,
               "total": null
             }
           },
           "momentum": {
             "cross": "golden",
-            "days_since_cross": 12,
-            "sma25": 95.82,
-            "sma75": 95.63,
-            "rsi": 41.4,
+            "days_since_cross": 13,
+            "sma25": 95.83,
+            "sma75": 95.61,
+            "rsi": 42.4,
             "rsi_state": "neutral"
           }
         },
@@ -2222,52 +2222,52 @@
           "ticker": "TIP",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": 0.11,
+              "price": 0.05,
               "total": null
             },
             "1W": {
-              "price": -0.84,
+              "price": -0.65,
               "total": null
             },
             "1M": {
-              "price": -1.47,
+              "price": -1.26,
               "total": null
             },
             "3M": {
-              "price": -1.3,
+              "price": -0.54,
               "total": null
             },
             "6M": {
-              "price": -4.36,
+              "price": -4.28,
               "total": null
             },
             "YTD": {
-              "price": -5.2,
+              "price": -5.16,
               "total": null
             },
             "1Y": {
               "price": -5.09,
-              "total": -1.0
+              "total": -0.99
             },
             "DD_52WH": {
-              "price": -6.87,
+              "price": -6.83,
               "total": null
             },
             "UP_52WL": {
-              "price": 0.28,
+              "price": 0.33,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 142,
-            "sma25": 104.83,
-            "sma75": 105.18,
-            "rsi": 39.5,
+            "days_since_cross": 143,
+            "sma25": 104.8,
+            "sma75": 105.15,
+            "rsi": 40.5,
             "rsi_state": "neutral"
           }
         },
@@ -2276,52 +2276,52 @@
           "ticker": "HYG",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": -0.05,
+              "price": 0.11,
               "total": null
             },
             "1W": {
-              "price": 0.07,
+              "price": 0.16,
               "total": null
             },
             "1M": {
-              "price": -0.28,
+              "price": -0.42,
               "total": null
             },
             "3M": {
-              "price": -3.24,
+              "price": -2.43,
               "total": null
             },
             "6M": {
-              "price": -4.78,
+              "price": -4.59,
               "total": null
             },
             "YTD": {
-              "price": -5.59,
+              "price": -5.49,
               "total": null
             },
             "1Y": {
-              "price": -5.36,
-              "total": 0.52
+              "price": -5.33,
+              "total": 0.55
             },
             "DD_52WH": {
-              "price": -6.23,
+              "price": -6.13,
               "total": null
             },
             "UP_52WL": {
-              "price": 0.22,
+              "price": 0.33,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 121,
-            "sma25": 76.31,
-            "sma75": 77.13,
-            "rsi": 42.1,
+            "days_since_cross": 122,
+            "sma25": 76.29,
+            "sma75": 77.09,
+            "rsi": 44.7,
             "rsi_state": "neutral"
           }
         }
@@ -2336,52 +2336,52 @@
           "ticker": "MAGS",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": -0.01,
+              "price": 0.51,
               "total": null
             },
             "1W": {
-              "price": 8.72,
+              "price": 8.57,
               "total": null
             },
             "1M": {
-              "price": 8.81,
+              "price": 1.61,
               "total": null
             },
             "3M": {
-              "price": -7.55,
+              "price": -6.45,
               "total": null
             },
             "6M": {
-              "price": 4.8,
+              "price": 6.79,
               "total": null
             },
             "YTD": {
-              "price": 1.71,
+              "price": 2.23,
               "total": null
             },
             "1Y": {
-              "price": -0.59,
-              "total": 0.87
+              "price": -1.03,
+              "total": 0.43
             },
             "DD_52WH": {
-              "price": -9.7,
+              "price": -9.25,
               "total": null
             },
             "UP_52WL": {
-              "price": 21.12,
+              "price": 21.74,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 24,
-            "sma25": 65.21,
-            "sma75": 69.0,
-            "rsi": 55.0,
+            "days_since_cross": 25,
+            "sma25": 65.25,
+            "sma75": 68.98,
+            "rsi": 56.1,
             "rsi_state": "neutral"
           }
         },
@@ -2390,52 +2390,52 @@
           "ticker": "SOXX",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": -4.68,
+              "price": 1.79,
               "total": null
             },
             "1W": {
-              "price": 9.51,
+              "price": 4.6,
               "total": null
             },
             "1M": {
-              "price": 13.95,
+              "price": 2.08,
               "total": null
             },
             "3M": {
-              "price": -26.35,
+              "price": -24.1,
               "total": null
             },
             "6M": {
-              "price": -35.6,
+              "price": -28.84,
               "total": null
             },
             "YTD": {
-              "price": 40.07,
+              "price": 42.58,
               "total": null
             },
             "1Y": {
-              "price": 38.83,
-              "total": 39.29
+              "price": 40.8,
+              "total": 41.26
             },
             "DD_52WH": {
-              "price": -35.6,
+              "price": -34.45,
               "total": null
             },
             "UP_52WL": {
-              "price": 40.07,
+              "price": 42.58,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 34,
-            "sma25": 137.02,
-            "sma75": 159.84,
-            "rsi": 49.5,
+            "days_since_cross": 35,
+            "sma25": 137.09,
+            "sma75": 159.4,
+            "rsi": 51.3,
             "rsi_state": "neutral"
           }
         },
@@ -2444,27 +2444,27 @@
           "ticker": "DRAM",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": -4.3,
+              "price": 1.59,
               "total": null
             },
             "1W": {
-              "price": 4.55,
+              "price": -1.23,
               "total": null
             },
             "1M": {
-              "price": 20.65,
+              "price": 3.34,
               "total": null
             },
             "3M": {
-              "price": -36.73,
+              "price": -33.94,
               "total": null
             },
             "6M": {
-              "price": -50.14,
+              "price": -40.93,
               "total": null
             },
             "YTD": {
@@ -2476,20 +2476,20 @@
               "total": null
             },
             "DD_52WH": {
-              "price": -50.14,
+              "price": -49.34,
               "total": null
             },
             "UP_52WL": {
-              "price": 44.99,
+              "price": 47.3,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 39,
-            "sma25": 39.99,
-            "sma75": 48.6,
-            "rsi": 47.4,
+            "days_since_cross": 40,
+            "sma25": 40.07,
+            "sma75": 48.33,
+            "rsi": 48.7,
             "rsi_state": "neutral"
           }
         },
@@ -2498,52 +2498,52 @@
           "ticker": "GDX",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": -0.55,
+              "price": 1.49,
               "total": null
             },
             "1W": {
-              "price": -0.55,
+              "price": 1.85,
               "total": null
             },
             "1M": {
-              "price": 11.18,
+              "price": 6.02,
               "total": null
             },
             "3M": {
-              "price": -22.26,
+              "price": -17.51,
               "total": null
             },
             "6M": {
-              "price": -6.62,
+              "price": -0.62,
               "total": null
             },
             "YTD": {
-              "price": -11.33,
+              "price": -10.02,
               "total": null
             },
             "1Y": {
-              "price": -15.67,
-              "total": -14.78
+              "price": -14.5,
+              "total": -13.6
             },
             "DD_52WH": {
-              "price": -34.35,
+              "price": -33.37,
               "total": null
             },
             "UP_52WL": {
-              "price": 11.18,
+              "price": 12.84,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 40,
-            "sma25": 77.28,
-            "sma75": 84.33,
-            "rsi": 44.0,
+            "days_since_cross": 41,
+            "sma25": 77.18,
+            "sma75": 84.05,
+            "rsi": 46.7,
             "rsi_state": "neutral"
           }
         },
@@ -2552,52 +2552,52 @@
           "ticker": "SIL",
           "review": false,
           "status": "ok",
-          "as_of": "2026-12-22",
+          "as_of": "2026-12-23",
           "stale": false,
           "returns": {
             "1D": {
-              "price": -0.97,
+              "price": 1.81,
               "total": null
             },
             "1W": {
-              "price": 0.54,
+              "price": 3.69,
               "total": null
             },
             "1M": {
-              "price": 14.58,
+              "price": 9.58,
               "total": null
             },
             "3M": {
-              "price": -29.08,
+              "price": -23.74,
               "total": null
             },
             "6M": {
-              "price": -16.84,
+              "price": -10.44,
               "total": null
             },
             "YTD": {
-              "price": -17.29,
+              "price": -15.79,
               "total": null
             },
             "1Y": {
-              "price": -21.55,
-              "total": -20.6
+              "price": -20.47,
+              "total": -19.5
             },
             "DD_52WH": {
-              "price": -41.47,
+              "price": -40.41,
               "total": null
             },
             "UP_52WL": {
-              "price": 14.58,
+              "price": 16.65,
               "total": null
             }
           },
           "momentum": {
             "cross": "dead",
-            "days_since_cross": 42,
-            "sma25": 69.1,
-            "sma75": 79.12,
-            "rsi": 45.1,
+            "days_since_cross": 43,
+            "sma25": 69.08,
+            "sma75": 78.75,
+            "rsi": 48.3,
             "rsi_state": "neutral"
           }
         }
