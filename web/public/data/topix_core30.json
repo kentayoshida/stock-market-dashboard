@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-28",
-  "generated_at": "2026-12-28T18:14:35+00:00",
+  "as_of": "2026-12-29",
+  "generated_at": "2026-12-29T16:01:03+00:00",
   "data_source": "jquants",
   "currency": "JPY",
   "market": "JP",
@@ -38,51 +38,51 @@
         "code": "2914",
         "review": false,
         "status": "ok",
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "returns": {
           "1D": {
-            "price": -0.21,
+            "price": -0.34,
             "total": null
           },
           "1W": {
-            "price": 2.15,
+            "price": 3.05,
             "total": null
           },
           "1M": {
-            "price": 6.17,
+            "price": 5.8,
             "total": null
           },
           "3M": {
-            "price": -10.51,
+            "price": -11.27,
             "total": null
           },
           "6M": {
-            "price": 0.96,
+            "price": 1.38,
             "total": null
           },
           "YTD": {
-            "price": 8.69,
+            "price": 8.32,
             "total": null
           },
           "1Y": {
-            "price": 6.44,
+            "price": 7.8,
             "total": null
           },
           "DD_52WH": {
-            "price": -21.1,
+            "price": -21.37,
             "total": null
           },
           "UP_52WL": {
-            "price": 16.43,
+            "price": 16.03,
             "total": null
           }
         },
         "momentum": {
           "cross": "dead",
-          "days_since_cross": 27,
-          "sma25": 5975.64,
-          "sma75": 6538.25,
-          "rsi": 51.7,
+          "days_since_cross": 28,
+          "sma25": 6006.0,
+          "sma75": 6529.89,
+          "rsi": 50.9,
           "rsi_state": "neutral"
         }
       },
@@ -92,1442 +92,38 @@
         "code": "3382",
         "review": false,
         "status": "ok",
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "returns": {
           "1D": {
-            "price": 0.42,
+            "price": 0.35,
             "total": null
           },
           "1W": {
-            "price": 3.72,
+            "price": 2.68,
             "total": null
           },
           "1M": {
-            "price": 3.72,
+            "price": 4.08,
             "total": null
           },
           "3M": {
-            "price": 13.73,
+            "price": 15.42,
             "total": null
           },
           "6M": {
-            "price": 19.49,
+            "price": 16.84,
             "total": null
           },
           "YTD": {
-            "price": 1.07,
+            "price": 1.42,
             "total": null
           },
           "1Y": {
-            "price": 0.53,
+            "price": 0.44,
             "total": null
           },
           "DD_52WH": {
-            "price": -4.23,
-            "total": null
-          },
-          "UP_52WL": {
-            "price": 24.02,
-            "total": null
-          }
-        },
-        "momentum": {
-          "cross": "golden",
-          "days_since_cross": 36,
-          "sma25": 2209.2,
-          "sma75": 2121.52,
-          "rsi": 63.2,
-          "rsi_state": "neutral"
-        }
-      },
-      {
-        "label": "信越化学工業",
-        "ticker": "4063",
-        "code": "4063",
-        "review": false,
-        "status": "ok",
-        "as_of": "2026-12-28",
-        "returns": {
-          "1D": {
-            "price": 0.46,
-            "total": null
-          },
-          "1W": {
-            "price": -2.39,
-            "total": null
-          },
-          "1M": {
-            "price": -2.34,
-            "total": null
-          },
-          "3M": {
-            "price": -5.26,
-            "total": null
-          },
-          "6M": {
-            "price": -19.41,
-            "total": null
-          },
-          "YTD": {
-            "price": 13.03,
-            "total": null
-          },
-          "1Y": {
-            "price": 12.55,
-            "total": null
-          },
-          "DD_52WH": {
-            "price": -29.44,
-            "total": null
-          },
-          "UP_52WL": {
-            "price": 13.22,
-            "total": null
-          }
-        },
-        "momentum": {
-          "cross": "dead",
-          "days_since_cross": 102,
-          "sma25": 5656.48,
-          "sma75": 5773.72,
-          "rsi": 44.6,
-          "rsi_state": "neutral"
-        }
-      },
-      {
-        "label": "武田薬品工業",
-        "ticker": "4502",
-        "code": "4502",
-        "review": false,
-        "status": "ok",
-        "as_of": "2026-12-28",
-        "returns": {
-          "1D": {
-            "price": 0.7,
-            "total": null
-          },
-          "1W": {
-            "price": 2.19,
-            "total": null
-          },
-          "1M": {
-            "price": -4.5,
-            "total": null
-          },
-          "3M": {
-            "price": 18.23,
-            "total": null
-          },
-          "6M": {
-            "price": 37.82,
-            "total": null
-          },
-          "YTD": {
-            "price": 45.01,
-            "total": null
-          },
-          "1Y": {
-            "price": 43.96,
-            "total": null
-          },
-          "DD_52WH": {
-            "price": -5.42,
-            "total": null
-          },
-          "UP_52WL": {
-            "price": 47.66,
-            "total": null
-          }
-        },
-        "momentum": {
-          "cross": "golden",
-          "days_since_cross": 105,
-          "sma25": 7122.04,
-          "sma75": 6513.55,
-          "rsi": 51.3,
-          "rsi_state": "neutral"
-        }
-      },
-      {
-        "label": "第一三共",
-        "ticker": "4568",
-        "code": "4568",
-        "review": false,
-        "status": "ok",
-        "as_of": "2026-12-28",
-        "returns": {
-          "1D": {
-            "price": 0.93,
-            "total": null
-          },
-          "1W": {
-            "price": 4.14,
-            "total": null
-          },
-          "1M": {
-            "price": 6.3,
-            "total": null
-          },
-          "3M": {
-            "price": 7.88,
-            "total": null
-          },
-          "6M": {
-            "price": 20.41,
-            "total": null
-          },
-          "YTD": {
-            "price": -8.81,
-            "total": null
-          },
-          "1Y": {
-            "price": -11.07,
-            "total": null
-          },
-          "DD_52WH": {
-            "price": -13.81,
-            "total": null
-          },
-          "UP_52WL": {
-            "price": 27.63,
-            "total": null
-          }
-        },
-        "momentum": {
-          "cross": "golden",
-          "days_since_cross": 27,
-          "sma25": 2937.58,
-          "sma75": 2831.93,
-          "rsi": 59.5,
-          "rsi_state": "neutral"
-        }
-      },
-      {
-        "label": "リクルートホールディングス",
-        "ticker": "6098",
-        "code": "6098",
-        "review": false,
-        "status": "ok",
-        "as_of": "2026-12-28",
-        "returns": {
-          "1D": {
-            "price": -1.62,
-            "total": null
-          },
-          "1W": {
-            "price": -2.9,
-            "total": null
-          },
-          "1M": {
-            "price": -3.59,
-            "total": null
-          },
-          "3M": {
-            "price": -2.1,
-            "total": null
-          },
-          "6M": {
-            "price": 45.83,
-            "total": null
-          },
-          "YTD": {
-            "price": 81.98,
-            "total": null
-          },
-          "1Y": {
-            "price": 76.92,
-            "total": null
-          },
-          "DD_52WH": {
-            "price": -16.15,
-            "total": null
-          },
-          "UP_52WL": {
-            "price": 163.33,
-            "total": null
-          }
-        },
-        "momentum": {
-          "cross": "dead",
-          "days_since_cross": 11,
-          "sma25": 16885.8,
-          "sma75": 17273.67,
-          "rsi": 41.1,
-          "rsi_state": "neutral"
-        }
-      },
-      {
-        "label": "ダイキン工業",
-        "ticker": "6367",
-        "code": "6367",
-        "review": false,
-        "status": "ok",
-        "as_of": "2026-12-28",
-        "returns": {
-          "1D": {
-            "price": 0.09,
-            "total": null
-          },
-          "1W": {
-            "price": 0.21,
-            "total": null
-          },
-          "1M": {
-            "price": -0.95,
-            "total": null
-          },
-          "3M": {
-            "price": 12.12,
-            "total": null
-          },
-          "6M": {
-            "price": -2.47,
-            "total": null
-          },
-          "YTD": {
-            "price": 16.81,
-            "total": null
-          },
-          "1Y": {
-            "price": 15.54,
-            "total": null
-          },
-          "DD_52WH": {
-            "price": -10.31,
-            "total": null
-          },
-          "UP_52WL": {
-            "price": 30.78,
-            "total": null
-          }
-        },
-        "momentum": {
-          "cross": "golden",
-          "days_since_cross": 31,
-          "sma25": 23680.2,
-          "sma75": 22213.67,
-          "rsi": 51.7,
-          "rsi_state": "neutral"
-        }
-      },
-      {
-        "label": "日立製作所",
-        "ticker": "6501",
-        "code": "6501",
-        "review": false,
-        "status": "ok",
-        "as_of": "2026-12-28",
-        "returns": {
-          "1D": {
-            "price": -0.25,
-            "total": null
-          },
-          "1W": {
-            "price": -0.29,
-            "total": null
-          },
-          "1M": {
-            "price": 13.82,
-            "total": null
-          },
-          "3M": {
-            "price": 6.6,
-            "total": null
-          },
-          "6M": {
-            "price": 31.35,
-            "total": null
-          },
-          "YTD": {
-            "price": 19.99,
-            "total": null
-          },
-          "1Y": {
-            "price": 18.3,
-            "total": null
-          },
-          "DD_52WH": {
-            "price": -0.29,
-            "total": null
-          },
-          "UP_52WL": {
-            "price": 31.77,
-            "total": null
-          }
-        },
-        "momentum": {
-          "cross": "golden",
-          "days_since_cross": 4,
-          "sma25": 5536.88,
-          "sma75": 5397.91,
-          "rsi": 62.9,
-          "rsi_state": "neutral"
-        }
-      },
-      {
-        "label": "三菱電機",
-        "ticker": "6503",
-        "code": "6503",
-        "review": false,
-        "status": "ok",
-        "as_of": "2026-12-28",
-        "returns": {
-          "1D": {
-            "price": 1.88,
-            "total": null
-          },
-          "1W": {
-            "price": 2.93,
-            "total": null
-          },
-          "1M": {
-            "price": 13.23,
-            "total": null
-          },
-          "3M": {
-            "price": 1.61,
-            "total": null
-          },
-          "6M": {
-            "price": -9.58,
-            "total": null
-          },
-          "YTD": {
-            "price": 15.53,
-            "total": null
-          },
-          "1Y": {
-            "price": 14.23,
-            "total": null
-          },
-          "DD_52WH": {
-            "price": -19.25,
-            "total": null
-          },
-          "UP_52WL": {
-            "price": 21.38,
-            "total": null
-          }
-        },
-        "momentum": {
-          "cross": "dead",
-          "days_since_cross": 116,
-          "sma25": 4929.84,
-          "sma75": 4957.4,
-          "rsi": 62.8,
-          "rsi_state": "neutral"
-        }
-      },
-      {
-        "label": "ソニーグループ",
-        "ticker": "6758",
-        "code": "6758",
-        "review": false,
-        "status": "ok",
-        "as_of": "2026-12-28",
-        "returns": {
-          "1D": {
-            "price": -0.66,
-            "total": null
-          },
-          "1W": {
-            "price": 0.79,
-            "total": null
-          },
-          "1M": {
-            "price": -4.08,
-            "total": null
-          },
-          "3M": {
-            "price": 15.03,
-            "total": null
-          },
-          "6M": {
-            "price": 32.32,
-            "total": null
-          },
-          "YTD": {
-            "price": 5.19,
-            "total": null
-          },
-          "1Y": {
-            "price": 4.65,
-            "total": null
-          },
-          "DD_52WH": {
-            "price": -6.2,
-            "total": null
-          },
-          "UP_52WL": {
-            "price": 35.98,
-            "total": null
-          }
-        },
-        "momentum": {
-          "cross": "golden",
-          "days_since_cross": 101,
-          "sma25": 4247.16,
-          "sma75": 4038.43,
-          "rsi": 52.3,
-          "rsi_state": "neutral"
-        }
-      },
-      {
-        "label": "アドバンテスト",
-        "ticker": "6857",
-        "code": "6857",
-        "review": false,
-        "status": "ok",
-        "as_of": "2026-12-28",
-        "returns": {
-          "1D": {
-            "price": -1.07,
-            "total": null
-          },
-          "1W": {
-            "price": -12.13,
-            "total": null
-          },
-          "1M": {
-            "price": -0.92,
-            "total": null
-          },
-          "3M": {
-            "price": -21.91,
-            "total": null
-          },
-          "6M": {
-            "price": -18.8,
-            "total": null
-          },
-          "YTD": {
-            "price": 34.15,
-            "total": null
-          },
-          "1Y": {
-            "price": 30.11,
-            "total": null
-          },
-          "DD_52WH": {
-            "price": -37.06,
-            "total": null
-          },
-          "UP_52WL": {
-            "price": 34.15,
-            "total": null
-          }
-        },
-        "momentum": {
-          "cross": "dead",
-          "days_since_cross": 29,
-          "sma25": 27229.6,
-          "sma75": 31352.4,
-          "rsi": 44.3,
-          "rsi_state": "neutral"
-        }
-      },
-      {
-        "label": "キーエンス",
-        "ticker": "6861",
-        "code": "6861",
-        "review": false,
-        "status": "ok",
-        "as_of": "2026-12-28",
-        "returns": {
-          "1D": {
-            "price": 0.55,
-            "total": null
-          },
-          "1W": {
-            "price": -0.26,
-            "total": null
-          },
-          "1M": {
-            "price": 4.85,
-            "total": null
-          },
-          "3M": {
-            "price": -0.86,
-            "total": null
-          },
-          "6M": {
-            "price": 0.94,
-            "total": null
-          },
-          "YTD": {
-            "price": 37.31,
-            "total": null
-          },
-          "1Y": {
-            "price": 36.63,
-            "total": null
-          },
-          "DD_52WH": {
-            "price": -11.22,
-            "total": null
-          },
-          "UP_52WL": {
-            "price": 46.12,
-            "total": null
-          }
-        },
-        "momentum": {
-          "cross": "dead",
-          "days_since_cross": 35,
-          "sma25": 15175.2,
-          "sma75": 15368.15,
-          "rsi": 54.9,
-          "rsi_state": "neutral"
-        }
-      },
-      {
-        "label": "三菱重工業",
-        "ticker": "7011",
-        "code": "7011",
-        "review": false,
-        "status": "ok",
-        "as_of": "2026-12-28",
-        "returns": {
-          "1D": {
-            "price": 1.74,
-            "total": null
-          },
-          "1W": {
-            "price": 0.94,
-            "total": null
-          },
-          "1M": {
-            "price": 25.48,
-            "total": null
-          },
-          "3M": {
-            "price": -11.43,
-            "total": null
-          },
-          "6M": {
-            "price": -3.5,
-            "total": null
-          },
-          "YTD": {
-            "price": -10.36,
-            "total": null
-          },
-          "1Y": {
-            "price": -10.62,
-            "total": null
-          },
-          "DD_52WH": {
-            "price": -33.74,
-            "total": null
-          },
-          "UP_52WL": {
-            "price": 31.27,
-            "total": null
-          }
-        },
-        "momentum": {
-          "cross": "dead",
-          "days_since_cross": 62,
-          "sma25": 3072.28,
-          "sma75": 3379.36,
-          "rsi": 64.7,
-          "rsi_state": "neutral"
-        }
-      },
-      {
-        "label": "トヨタ自動車",
-        "ticker": "7203",
-        "code": "7203",
-        "review": false,
-        "status": "ok",
-        "as_of": "2026-12-28",
-        "returns": {
-          "1D": {
-            "price": 0.31,
-            "total": null
-          },
-          "1W": {
-            "price": 3.23,
-            "total": null
-          },
-          "1M": {
-            "price": 4.93,
-            "total": null
-          },
-          "3M": {
-            "price": 18.9,
-            "total": null
-          },
-          "6M": {
-            "price": 28.29,
-            "total": null
-          },
-          "YTD": {
-            "price": 5.81,
-            "total": null
-          },
-          "1Y": {
-            "price": 5.06,
-            "total": null
-          },
-          "DD_52WH": {
-            "price": -9.96,
-            "total": null
-          },
-          "UP_52WL": {
-            "price": 32.2,
-            "total": null
-          }
-        },
-        "momentum": {
-          "cross": "golden",
-          "days_since_cross": 36,
-          "sma25": 3428.16,
-          "sma75": 3213.49,
-          "rsi": 60.6,
-          "rsi_state": "neutral"
-        }
-      },
-      {
-        "label": "本田技研工業",
-        "ticker": "7267",
-        "code": "7267",
-        "review": false,
-        "status": "ok",
-        "as_of": "2026-12-28",
-        "returns": {
-          "1D": {
-            "price": 0.8,
-            "total": null
-          },
-          "1W": {
-            "price": 2.0,
-            "total": null
-          },
-          "1M": {
-            "price": 6.14,
-            "total": null
-          },
-          "3M": {
-            "price": 9.72,
-            "total": null
-          },
-          "6M": {
-            "price": 30.04,
-            "total": null
-          },
-          "YTD": {
-            "price": 22.72,
-            "total": null
-          },
-          "1Y": {
-            "price": 22.36,
-            "total": null
-          },
-          "DD_52WH": {
-            "price": -2.91,
-            "total": null
-          },
-          "UP_52WL": {
-            "price": 50.68,
-            "total": null
-          }
-        },
-        "momentum": {
-          "cross": "golden",
-          "days_since_cross": 136,
-          "sma25": 1831.64,
-          "sma75": 1777.89,
-          "rsi": 56.2,
-          "rsi_state": "neutral"
-        }
-      },
-      {
-        "label": "HOYA",
-        "ticker": "7741",
-        "code": "7741",
-        "review": false,
-        "status": "ok",
-        "as_of": "2026-12-28",
-        "returns": {
-          "1D": {
-            "price": -0.72,
-            "total": null
-          },
-          "1W": {
-            "price": -1.73,
-            "total": null
-          },
-          "1M": {
-            "price": 1.73,
-            "total": null
-          },
-          "3M": {
-            "price": 4.9,
-            "total": null
-          },
-          "6M": {
-            "price": -3.25,
-            "total": null
-          },
-          "YTD": {
-            "price": 4.48,
-            "total": null
-          },
-          "1Y": {
-            "price": 4.59,
-            "total": null
-          },
-          "DD_52WH": {
-            "price": -17.6,
-            "total": null
-          },
-          "UP_52WL": {
-            "price": 10.82,
-            "total": null
-          }
-        },
-        "momentum": {
-          "cross": "golden",
-          "days_since_cross": 5,
-          "sma25": 24747.2,
-          "sma75": 24431.27,
-          "rsi": 50.3,
-          "rsi_state": "neutral"
-        }
-      },
-      {
-        "label": "任天堂",
-        "ticker": "7974",
-        "code": "7974",
-        "review": false,
-        "status": "ok",
-        "as_of": "2026-12-28",
-        "returns": {
-          "1D": {
-            "price": -0.49,
-            "total": null
-          },
-          "1W": {
-            "price": 1.58,
-            "total": null
-          },
-          "1M": {
-            "price": 4.12,
-            "total": null
-          },
-          "3M": {
-            "price": 17.59,
-            "total": null
-          },
-          "6M": {
-            "price": 42.75,
-            "total": null
-          },
-          "YTD": {
-            "price": -11.22,
-            "total": null
-          },
-          "1Y": {
-            "price": -12.87,
-            "total": null
-          },
-          "DD_52WH": {
-            "price": -13.35,
-            "total": null
-          },
-          "UP_52WL": {
-            "price": 42.75,
-            "total": null
-          }
-        },
-        "momentum": {
-          "cross": "golden",
-          "days_since_cross": 93,
-          "sma25": 8862.64,
-          "sma75": 8527.08,
-          "rsi": 61.7,
-          "rsi_state": "neutral"
-        }
-      },
-      {
-        "label": "伊藤忠商事",
-        "ticker": "8001",
-        "code": "8001",
-        "review": false,
-        "status": "ok",
-        "as_of": "2026-12-28",
-        "returns": {
-          "1D": {
-            "price": 0.99,
-            "total": null
-          },
-          "1W": {
-            "price": 0.47,
-            "total": null
-          },
-          "1M": {
-            "price": 2.08,
-            "total": null
-          },
-          "3M": {
-            "price": 5.73,
-            "total": null
-          },
-          "6M": {
-            "price": 28.36,
-            "total": null
-          },
-          "YTD": {
-            "price": 19.16,
-            "total": null
-          },
-          "1Y": {
-            "price": 23.03,
-            "total": null
-          },
-          "DD_52WH": {
-            "price": -2.45,
-            "total": null
-          },
-          "UP_52WL": {
-            "price": 29.74,
-            "total": null
-          }
-        },
-        "momentum": {
-          "cross": "golden",
-          "days_since_cross": 98,
-          "sma25": 2299.32,
-          "sma75": 2288.93,
-          "rsi": 56.6,
-          "rsi_state": "neutral"
-        }
-      },
-      {
-        "label": "三井物産",
-        "ticker": "8031",
-        "code": "8031",
-        "review": false,
-        "status": "ok",
-        "as_of": "2026-12-28",
-        "returns": {
-          "1D": {
-            "price": 1.01,
-            "total": null
-          },
-          "1W": {
-            "price": 0.84,
-            "total": null
-          },
-          "1M": {
-            "price": 2.62,
-            "total": null
-          },
-          "3M": {
-            "price": -4.18,
-            "total": null
-          },
-          "6M": {
-            "price": 6.72,
-            "total": null
-          },
-          "YTD": {
-            "price": 3.62,
-            "total": null
-          },
-          "1Y": {
-            "price": 5.39,
-            "total": null
-          },
-          "DD_52WH": {
-            "price": -27.75,
-            "total": null
-          },
-          "UP_52WL": {
-            "price": 8.85,
-            "total": null
-          }
-        },
-        "momentum": {
-          "cross": "dead",
-          "days_since_cross": 26,
-          "sma25": 4676.32,
-          "sma75": 4873.48,
-          "rsi": 54.9,
-          "rsi_state": "neutral"
-        }
-      },
-      {
-        "label": "東京エレクトロン",
-        "ticker": "8035",
-        "code": "8035",
-        "review": false,
-        "status": "ok",
-        "as_of": "2026-12-28",
-        "returns": {
-          "1D": {
-            "price": -0.44,
-            "total": null
-          },
-          "1W": {
-            "price": -6.53,
-            "total": null
-          },
-          "1M": {
-            "price": -2.83,
-            "total": null
-          },
-          "3M": {
-            "price": -29.09,
-            "total": null
-          },
-          "6M": {
-            "price": -45.23,
-            "total": null
-          },
-          "YTD": {
-            "price": 16.36,
-            "total": null
-          },
-          "1Y": {
-            "price": 16.33,
-            "total": null
-          },
-          "DD_52WH": {
-            "price": -49.32,
-            "total": null
-          },
-          "UP_52WL": {
-            "price": 16.67,
-            "total": null
-          }
-        },
-        "momentum": {
-          "cross": "dead",
-          "days_since_cross": 88,
-          "sma25": 8303.72,
-          "sma75": 9645.96,
-          "rsi": 43.1,
-          "rsi_state": "neutral"
-        }
-      },
-      {
-        "label": "三菱商事",
-        "ticker": "8058",
-        "code": "8058",
-        "review": false,
-        "status": "ok",
-        "as_of": "2026-12-28",
-        "returns": {
-          "1D": {
-            "price": 1.39,
-            "total": null
-          },
-          "1W": {
-            "price": 0.45,
-            "total": null
-          },
-          "1M": {
-            "price": -0.68,
-            "total": null
-          },
-          "3M": {
-            "price": 6.27,
-            "total": null
-          },
-          "6M": {
-            "price": 16.28,
-            "total": null
-          },
-          "YTD": {
-            "price": 42.78,
-            "total": null
-          },
-          "1Y": {
-            "price": 45.08,
-            "total": null
-          },
-          "DD_52WH": {
-            "price": -12.95,
-            "total": null
-          },
-          "UP_52WL": {
-            "price": 43.46,
-            "total": null
-          }
-        },
-        "momentum": {
-          "cross": "golden",
-          "days_since_cross": 33,
-          "sma25": 5150.24,
-          "sma75": 4987.97,
-          "rsi": 50.8,
-          "rsi_state": "neutral"
-        }
-      },
-      {
-        "label": "三菱UFJフィナンシャル・グループ",
-        "ticker": "8306",
-        "code": "8306",
-        "review": false,
-        "status": "ok",
-        "as_of": "2026-12-28",
-        "returns": {
-          "1D": {
-            "price": 0.99,
-            "total": null
-          },
-          "1W": {
-            "price": 0.79,
-            "total": null
-          },
-          "1M": {
-            "price": -3.82,
-            "total": null
-          },
-          "3M": {
-            "price": -17.5,
-            "total": null
-          },
-          "6M": {
-            "price": -5.39,
-            "total": null
-          },
-          "YTD": {
-            "price": 23.14,
-            "total": null
-          },
-          "1Y": {
-            "price": 23.52,
-            "total": null
-          },
-          "DD_52WH": {
-            "price": -19.19,
-            "total": null
-          },
-          "UP_52WL": {
-            "price": 23.14,
-            "total": null
-          }
-        },
-        "momentum": {
-          "cross": "dead",
-          "days_since_cross": 46,
-          "sma25": 3124.6,
-          "sma75": 3369.36,
-          "rsi": 44.7,
-          "rsi_state": "neutral"
-        }
-      },
-      {
-        "label": "三井住友フィナンシャルグループ",
-        "ticker": "8316",
-        "code": "8316",
-        "review": false,
-        "status": "ok",
-        "as_of": "2026-12-28",
-        "returns": {
-          "1D": {
-            "price": 1.09,
-            "total": null
-          },
-          "1W": {
-            "price": 1.21,
-            "total": null
-          },
-          "1M": {
-            "price": -2.39,
-            "total": null
-          },
-          "3M": {
-            "price": -14.82,
-            "total": null
-          },
-          "6M": {
-            "price": -6.84,
-            "total": null
-          },
-          "YTD": {
-            "price": 18.11,
-            "total": null
-          },
-          "1Y": {
-            "price": 16.72,
-            "total": null
-          },
-          "DD_52WH": {
-            "price": -17.47,
-            "total": null
-          },
-          "UP_52WL": {
-            "price": 18.94,
-            "total": null
-          }
-        },
-        "momentum": {
-          "cross": "dead",
-          "days_since_cross": 50,
-          "sma25": 3004.76,
-          "sma75": 3191.18,
-          "rsi": 47.2,
-          "rsi_state": "neutral"
-        }
-      },
-      {
-        "label": "みずほフィナンシャルグループ",
-        "ticker": "8411",
-        "code": "8411",
-        "review": false,
-        "status": "ok",
-        "as_of": "2026-12-28",
-        "returns": {
-          "1D": {
-            "price": 1.12,
-            "total": null
-          },
-          "1W": {
-            "price": -0.2,
-            "total": null
-          },
-          "1M": {
-            "price": -1.83,
-            "total": null
-          },
-          "3M": {
-            "price": -14.07,
-            "total": null
-          },
-          "6M": {
-            "price": -2.99,
-            "total": null
-          },
-          "YTD": {
-            "price": 32.65,
-            "total": null
-          },
-          "1Y": {
-            "price": 33.42,
-            "total": null
-          },
-          "DD_52WH": {
-            "price": -14.63,
-            "total": null
-          },
-          "UP_52WL": {
-            "price": 32.65,
-            "total": null
-          }
-        },
-        "momentum": {
-          "cross": "dead",
-          "days_since_cross": 45,
-          "sma25": 7603.0,
-          "sma75": 7963.61,
-          "rsi": 49.4,
-          "rsi_state": "neutral"
-        }
-      },
-      {
-        "label": "東京海上ホールディングス",
-        "ticker": "8766",
-        "code": "8766",
-        "review": false,
-        "status": "ok",
-        "as_of": "2026-12-28",
-        "returns": {
-          "1D": {
-            "price": 0.55,
-            "total": null
-          },
-          "1W": {
-            "price": 2.59,
-            "total": null
-          },
-          "1M": {
-            "price": -1.4,
-            "total": null
-          },
-          "3M": {
-            "price": 8.87,
-            "total": null
-          },
-          "6M": {
-            "price": 27.36,
-            "total": null
-          },
-          "YTD": {
-            "price": 51.13,
-            "total": null
-          },
-          "1Y": {
-            "price": 51.5,
-            "total": null
-          },
-          "DD_52WH": {
-            "price": -4.45,
-            "total": null
-          },
-          "UP_52WL": {
-            "price": 57.53,
-            "total": null
-          }
-        },
-        "momentum": {
-          "cross": "golden",
-          "days_since_cross": null,
-          "sma25": 582.72,
-          "sma75": 562.78,
-          "rsi": 54.8,
-          "rsi_state": "neutral"
-        }
-      },
-      {
-        "label": "NTT",
-        "ticker": "9432",
-        "code": "9432",
-        "review": false,
-        "status": "ok",
-        "as_of": "2026-12-28",
-        "returns": {
-          "1D": {
-            "price": 0.27,
-            "total": null
-          },
-          "1W": {
-            "price": 2.23,
-            "total": null
-          },
-          "1M": {
-            "price": 8.48,
-            "total": null
-          },
-          "3M": {
-            "price": 4.75,
-            "total": null
-          },
-          "6M": {
-            "price": 26.82,
-            "total": null
-          },
-          "YTD": {
-            "price": 16.04,
-            "total": null
-          },
-          "1Y": {
-            "price": 15.24,
-            "total": null
-          },
-          "DD_52WH": {
-            "price": 0.0,
-            "total": null
-          },
-          "UP_52WL": {
-            "price": 28.15,
-            "total": null
-          }
-        },
-        "momentum": {
-          "cross": "golden",
-          "days_since_cross": 3,
-          "sma25": 174.08,
-          "sma75": 172.69,
-          "rsi": 71.1,
-          "rsi_state": "overbought"
-        }
-      },
-      {
-        "label": "KDDI",
-        "ticker": "9433",
-        "code": "9433",
-        "review": false,
-        "status": "ok",
-        "as_of": "2026-12-28",
-        "returns": {
-          "1D": {
-            "price": 0.29,
-            "total": null
-          },
-          "1W": {
-            "price": 0.19,
-            "total": null
-          },
-          "1M": {
-            "price": 4.2,
-            "total": null
-          },
-          "3M": {
-            "price": -2.62,
-            "total": null
-          },
-          "6M": {
-            "price": 8.3,
-            "total": null
-          },
-          "YTD": {
-            "price": 7.2,
-            "total": null
-          },
-          "1Y": {
-            "price": 5.56,
-            "total": null
-          },
-          "DD_52WH": {
-            "price": -6.61,
-            "total": null
-          },
-          "UP_52WL": {
-            "price": 15.31,
-            "total": null
-          }
-        },
-        "momentum": {
-          "cross": "dead",
-          "days_since_cross": 41,
-          "sma25": 2835.54,
-          "sma75": 2892.35,
-          "rsi": 56.8,
-          "rsi_state": "neutral"
-        }
-      },
-      {
-        "label": "ソフトバンク",
-        "ticker": "9434",
-        "code": "9434",
-        "review": false,
-        "status": "ok",
-        "as_of": "2026-12-28",
-        "returns": {
-          "1D": {
-            "price": 0.4,
-            "total": null
-          },
-          "1W": {
-            "price": 1.52,
-            "total": null
-          },
-          "1M": {
-            "price": 7.98,
-            "total": null
-          },
-          "3M": {
-            "price": 3.48,
-            "total": null
-          },
-          "6M": {
-            "price": 23.6,
-            "total": null
-          },
-          "YTD": {
-            "price": 17.78,
-            "total": null
-          },
-          "1Y": {
-            "price": 16.54,
-            "total": null
-          },
-          "DD_52WH": {
-            "price": 0.0,
+            "price": -3.89,
             "total": null
           },
           "UP_52WL": {
@@ -1537,10 +133,1414 @@
         },
         "momentum": {
           "cross": "golden",
+          "days_since_cross": 37,
+          "sma25": 2216.02,
+          "sma75": 2124.76,
+          "rsi": 64.3,
+          "rsi_state": "neutral"
+        }
+      },
+      {
+        "label": "信越化学工業",
+        "ticker": "4063",
+        "code": "4063",
+        "review": false,
+        "status": "ok",
+        "as_of": "2026-12-29",
+        "returns": {
+          "1D": {
+            "price": 1.53,
+            "total": null
+          },
+          "1W": {
+            "price": 0.94,
+            "total": null
+          },
+          "1M": {
+            "price": -0.85,
+            "total": null
+          },
+          "3M": {
+            "price": -2.73,
+            "total": null
+          },
+          "6M": {
+            "price": -19.45,
+            "total": null
+          },
+          "YTD": {
+            "price": 14.75,
+            "total": null
+          },
+          "1Y": {
+            "price": 13.91,
+            "total": null
+          },
+          "DD_52WH": {
+            "price": -28.36,
+            "total": null
+          },
+          "UP_52WL": {
+            "price": 14.94,
+            "total": null
+          }
+        },
+        "momentum": {
+          "cross": "dead",
+          "days_since_cross": 103,
+          "sma25": 5661.8,
+          "sma75": 5770.71,
+          "rsi": 48.7,
+          "rsi_state": "neutral"
+        }
+      },
+      {
+        "label": "武田薬品工業",
+        "ticker": "4502",
+        "code": "4502",
+        "review": false,
+        "status": "ok",
+        "as_of": "2026-12-29",
+        "returns": {
+          "1D": {
+            "price": -0.21,
+            "total": null
+          },
+          "1W": {
+            "price": 0.04,
+            "total": null
+          },
+          "1M": {
+            "price": -4.7,
+            "total": null
+          },
+          "3M": {
+            "price": 21.9,
+            "total": null
+          },
+          "6M": {
+            "price": 35.16,
+            "total": null
+          },
+          "YTD": {
+            "price": 44.69,
+            "total": null
+          },
+          "1Y": {
+            "price": 42.6,
+            "total": null
+          },
+          "DD_52WH": {
+            "price": -5.63,
+            "total": null
+          },
+          "UP_52WL": {
+            "price": 47.35,
+            "total": null
+          }
+        },
+        "momentum": {
+          "cross": "golden",
+          "days_since_cross": 106,
+          "sma25": 7119.48,
+          "sma75": 6529.8,
+          "rsi": 50.6,
+          "rsi_state": "neutral"
+        }
+      },
+      {
+        "label": "第一三共",
+        "ticker": "4568",
+        "code": "4568",
+        "review": false,
+        "status": "ok",
+        "as_of": "2026-12-29",
+        "returns": {
+          "1D": {
+            "price": -1.24,
+            "total": null
+          },
+          "1W": {
+            "price": 0.57,
+            "total": null
+          },
+          "1M": {
+            "price": 4.98,
+            "total": null
+          },
+          "3M": {
+            "price": 8.28,
+            "total": null
+          },
+          "6M": {
+            "price": 15.34,
+            "total": null
+          },
+          "YTD": {
+            "price": -9.95,
+            "total": null
+          },
+          "1Y": {
+            "price": -10.53,
+            "total": null
+          },
+          "DD_52WH": {
+            "price": -14.88,
+            "total": null
+          },
+          "UP_52WL": {
+            "price": 26.05,
+            "total": null
+          }
+        },
+        "momentum": {
+          "cross": "golden",
+          "days_since_cross": 28,
+          "sma25": 2948.7,
+          "sma75": 2835.65,
+          "rsi": 56.0,
+          "rsi_state": "neutral"
+        }
+      },
+      {
+        "label": "リクルートホールディングス",
+        "ticker": "6098",
+        "code": "6098",
+        "review": false,
+        "status": "ok",
+        "as_of": "2026-12-29",
+        "returns": {
+          "1D": {
+            "price": 1.61,
+            "total": null
+          },
+          "1W": {
+            "price": 0.37,
+            "total": null
+          },
+          "1M": {
+            "price": -2.04,
+            "total": null
+          },
+          "3M": {
+            "price": -2.04,
+            "total": null
+          },
+          "6M": {
+            "price": 44.84,
+            "total": null
+          },
+          "YTD": {
+            "price": 84.92,
+            "total": null
+          },
+          "1Y": {
+            "price": 81.7,
+            "total": null
+          },
+          "DD_52WH": {
+            "price": -14.79,
+            "total": null
+          },
+          "UP_52WL": {
+            "price": 167.58,
+            "total": null
+          }
+        },
+        "momentum": {
+          "cross": "dead",
+          "days_since_cross": 12,
+          "sma25": 16843.8,
+          "sma75": 17276.6,
+          "rsi": 44.5,
+          "rsi_state": "neutral"
+        }
+      },
+      {
+        "label": "ダイキン工業",
+        "ticker": "6367",
+        "code": "6367",
+        "review": false,
+        "status": "ok",
+        "as_of": "2026-12-29",
+        "returns": {
+          "1D": {
+            "price": -0.04,
+            "total": null
+          },
+          "1W": {
+            "price": -1.16,
+            "total": null
+          },
+          "1M": {
+            "price": -0.99,
+            "total": null
+          },
+          "3M": {
+            "price": 13.23,
+            "total": null
+          },
+          "6M": {
+            "price": -4.15,
+            "total": null
+          },
+          "YTD": {
+            "price": 16.76,
+            "total": null
+          },
+          "1Y": {
+            "price": 17.87,
+            "total": null
+          },
+          "DD_52WH": {
+            "price": -10.34,
+            "total": null
+          },
+          "UP_52WL": {
+            "price": 30.72,
+            "total": null
+          }
+        },
+        "momentum": {
+          "cross": "golden",
+          "days_since_cross": 32,
+          "sma25": 23663.0,
+          "sma75": 22250.8,
+          "rsi": 51.5,
+          "rsi_state": "neutral"
+        }
+      },
+      {
+        "label": "日立製作所",
+        "ticker": "6501",
+        "code": "6501",
+        "review": false,
+        "status": "ok",
+        "as_of": "2026-12-29",
+        "returns": {
+          "1D": {
+            "price": 1.14,
+            "total": null
+          },
+          "1W": {
+            "price": 0.9,
+            "total": null
+          },
+          "1M": {
+            "price": 15.11,
+            "total": null
+          },
+          "3M": {
+            "price": 8.86,
+            "total": null
+          },
+          "6M": {
+            "price": 32.61,
+            "total": null
+          },
+          "YTD": {
+            "price": 21.36,
+            "total": null
+          },
+          "1Y": {
+            "price": 20.69,
+            "total": null
+          },
+          "DD_52WH": {
+            "price": 0.0,
+            "total": null
+          },
+          "UP_52WL": {
+            "price": 33.27,
+            "total": null
+          }
+        },
+        "momentum": {
+          "cross": "golden",
+          "days_since_cross": 5,
+          "sma25": 5575.88,
+          "sma75": 5405.79,
+          "rsi": 64.8,
+          "rsi_state": "neutral"
+        }
+      },
+      {
+        "label": "三菱電機",
+        "ticker": "6503",
+        "code": "6503",
+        "review": false,
+        "status": "ok",
+        "as_of": "2026-12-29",
+        "returns": {
+          "1D": {
+            "price": 2.4,
+            "total": null
+          },
+          "1W": {
+            "price": 2.28,
+            "total": null
+          },
+          "1M": {
+            "price": 15.95,
+            "total": null
+          },
+          "3M": {
+            "price": 5.71,
+            "total": null
+          },
+          "6M": {
+            "price": -7.44,
+            "total": null
+          },
+          "YTD": {
+            "price": 18.3,
+            "total": null
+          },
+          "1Y": {
+            "price": 17.43,
+            "total": null
+          },
+          "DD_52WH": {
+            "price": -17.32,
+            "total": null
+          },
+          "UP_52WL": {
+            "price": 24.29,
+            "total": null
+          }
+        },
+        "momentum": {
+          "cross": "golden",
+          "days_since_cross": 0,
+          "sma25": 4961.92,
+          "sma75": 4957.92,
+          "rsi": 66.4,
+          "rsi_state": "neutral"
+        }
+      },
+      {
+        "label": "ソニーグループ",
+        "ticker": "6758",
+        "code": "6758",
+        "review": false,
+        "status": "ok",
+        "as_of": "2026-12-29",
+        "returns": {
+          "1D": {
+            "price": 0.66,
+            "total": null
+          },
+          "1W": {
+            "price": 0.07,
+            "total": null
+          },
+          "1M": {
+            "price": -3.44,
+            "total": null
+          },
+          "3M": {
+            "price": 14.17,
+            "total": null
+          },
+          "6M": {
+            "price": 29.16,
+            "total": null
+          },
+          "YTD": {
+            "price": 5.89,
+            "total": null
+          },
+          "1Y": {
+            "price": 5.76,
+            "total": null
+          },
+          "DD_52WH": {
+            "price": -5.58,
+            "total": null
+          },
+          "UP_52WL": {
+            "price": 36.88,
+            "total": null
+          }
+        },
+        "momentum": {
+          "cross": "golden",
+          "days_since_cross": 102,
+          "sma25": 4244.72,
+          "sma75": 4044.84,
+          "rsi": 54.4,
+          "rsi_state": "neutral"
+        }
+      },
+      {
+        "label": "アドバンテスト",
+        "ticker": "6857",
+        "code": "6857",
+        "review": false,
+        "status": "ok",
+        "as_of": "2026-12-29",
+        "returns": {
+          "1D": {
+            "price": 3.26,
+            "total": null
+          },
+          "1W": {
+            "price": -5.83,
+            "total": null
+          },
+          "1M": {
+            "price": 2.31,
+            "total": null
+          },
+          "3M": {
+            "price": -19.79,
+            "total": null
+          },
+          "6M": {
+            "price": -14.87,
+            "total": null
+          },
+          "YTD": {
+            "price": 38.53,
+            "total": null
+          },
+          "1Y": {
+            "price": 37.51,
+            "total": null
+          },
+          "DD_52WH": {
+            "price": -35.01,
+            "total": null
+          },
+          "UP_52WL": {
+            "price": 38.53,
+            "total": null
+          }
+        },
+        "momentum": {
+          "cross": "dead",
+          "days_since_cross": 30,
+          "sma25": 27226.6,
+          "sma75": 31255.33,
+          "rsi": 47.6,
+          "rsi_state": "neutral"
+        }
+      },
+      {
+        "label": "キーエンス",
+        "ticker": "6861",
+        "code": "6861",
+        "review": false,
+        "status": "ok",
+        "as_of": "2026-12-29",
+        "returns": {
+          "1D": {
+            "price": 0.32,
+            "total": null
+          },
+          "1W": {
+            "price": 0.1,
+            "total": null
+          },
+          "1M": {
+            "price": 5.19,
+            "total": null
+          },
+          "3M": {
+            "price": -1.77,
+            "total": null
+          },
+          "6M": {
+            "price": -0.16,
+            "total": null
+          },
+          "YTD": {
+            "price": 37.75,
+            "total": null
+          },
+          "1Y": {
+            "price": 36.59,
+            "total": null
+          },
+          "DD_52WH": {
+            "price": -10.93,
+            "total": null
+          },
+          "UP_52WL": {
+            "price": 46.59,
+            "total": null
+          }
+        },
+        "momentum": {
+          "cross": "dead",
+          "days_since_cross": 36,
+          "sma25": 15209.8,
+          "sma75": 15365.97,
+          "rsi": 55.6,
+          "rsi_state": "neutral"
+        }
+      },
+      {
+        "label": "三菱重工業",
+        "ticker": "7011",
+        "code": "7011",
+        "review": false,
+        "status": "ok",
+        "as_of": "2026-12-29",
+        "returns": {
+          "1D": {
+            "price": 3.49,
+            "total": null
+          },
+          "1W": {
+            "price": 2.83,
+            "total": null
+          },
+          "1M": {
+            "price": 29.86,
+            "total": null
+          },
+          "3M": {
+            "price": -6.09,
+            "total": null
+          },
+          "6M": {
+            "price": -2.44,
+            "total": null
+          },
+          "YTD": {
+            "price": -7.24,
+            "total": null
+          },
+          "1Y": {
+            "price": -8.24,
+            "total": null
+          },
+          "DD_52WH": {
+            "price": -31.43,
+            "total": null
+          },
+          "UP_52WL": {
+            "price": 35.85,
+            "total": null
+          }
+        },
+        "momentum": {
+          "cross": "dead",
+          "days_since_cross": 63,
+          "sma25": 3102.18,
+          "sma75": 3375.8,
+          "rsi": 69.1,
+          "rsi_state": "neutral"
+        }
+      },
+      {
+        "label": "トヨタ自動車",
+        "ticker": "7203",
+        "code": "7203",
+        "review": false,
+        "status": "ok",
+        "as_of": "2026-12-29",
+        "returns": {
+          "1D": {
+            "price": 0.08,
+            "total": null
+          },
+          "1W": {
+            "price": -0.53,
+            "total": null
+          },
+          "1M": {
+            "price": 5.02,
+            "total": null
+          },
+          "3M": {
+            "price": 23.34,
+            "total": null
+          },
+          "6M": {
+            "price": 28.21,
+            "total": null
+          },
+          "YTD": {
+            "price": 5.9,
+            "total": null
+          },
+          "1Y": {
+            "price": 5.65,
+            "total": null
+          },
+          "DD_52WH": {
+            "price": -9.89,
+            "total": null
+          },
+          "UP_52WL": {
+            "price": 32.32,
+            "total": null
+          }
+        },
+        "momentum": {
+          "cross": "golden",
+          "days_since_cross": 37,
+          "sma25": 3437.88,
+          "sma75": 3219.59,
+          "rsi": 60.8,
+          "rsi_state": "neutral"
+        }
+      },
+      {
+        "label": "本田技研工業",
+        "ticker": "7267",
+        "code": "7267",
+        "review": false,
+        "status": "ok",
+        "as_of": "2026-12-29",
+        "returns": {
+          "1D": {
+            "price": 0.34,
+            "total": null
+          },
+          "1W": {
+            "price": -2.17,
+            "total": null
+          },
+          "1M": {
+            "price": 6.5,
+            "total": null
+          },
+          "3M": {
+            "price": 13.33,
+            "total": null
+          },
+          "6M": {
+            "price": 28.15,
+            "total": null
+          },
+          "YTD": {
+            "price": 23.14,
+            "total": null
+          },
+          "1Y": {
+            "price": 22.74,
+            "total": null
+          },
+          "DD_52WH": {
+            "price": -2.58,
+            "total": null
+          },
+          "UP_52WL": {
+            "price": 51.2,
+            "total": null
+          }
+        },
+        "momentum": {
+          "cross": "golden",
+          "days_since_cross": 137,
+          "sma25": 1837.72,
+          "sma75": 1780.51,
+          "rsi": 57.0,
+          "rsi_state": "neutral"
+        }
+      },
+      {
+        "label": "HOYA",
+        "ticker": "7741",
+        "code": "7741",
+        "review": false,
+        "status": "ok",
+        "as_of": "2026-12-29",
+        "returns": {
+          "1D": {
+            "price": 1.33,
+            "total": null
+          },
+          "1W": {
+            "price": 0.48,
+            "total": null
+          },
+          "1M": {
+            "price": 3.08,
+            "total": null
+          },
+          "3M": {
+            "price": 7.97,
+            "total": null
+          },
+          "6M": {
+            "price": -2.83,
+            "total": null
+          },
+          "YTD": {
+            "price": 5.87,
+            "total": null
+          },
+          "1Y": {
+            "price": 6.88,
+            "total": null
+          },
+          "DD_52WH": {
+            "price": -16.5,
+            "total": null
+          },
+          "UP_52WL": {
+            "price": 12.29,
+            "total": null
+          }
+        },
+        "momentum": {
+          "cross": "golden",
           "days_since_cross": 6,
-          "sma25": 242.68,
-          "sma75": 241.92,
-          "rsi": 67.0,
+          "sma25": 24800.6,
+          "sma75": 24443.67,
+          "rsi": 54.2,
+          "rsi_state": "neutral"
+        }
+      },
+      {
+        "label": "任天堂",
+        "ticker": "7974",
+        "code": "7974",
+        "review": false,
+        "status": "ok",
+        "as_of": "2026-12-29",
+        "returns": {
+          "1D": {
+            "price": 1.51,
+            "total": null
+          },
+          "1W": {
+            "price": 4.0,
+            "total": null
+          },
+          "1M": {
+            "price": 5.69,
+            "total": null
+          },
+          "3M": {
+            "price": 20.92,
+            "total": null
+          },
+          "6M": {
+            "price": 37.68,
+            "total": null
+          },
+          "YTD": {
+            "price": -9.88,
+            "total": null
+          },
+          "1Y": {
+            "price": -11.1,
+            "total": null
+          },
+          "DD_52WH": {
+            "price": -12.04,
+            "total": null
+          },
+          "UP_52WL": {
+            "price": 44.91,
+            "total": null
+          }
+        },
+        "momentum": {
+          "cross": "golden",
+          "days_since_cross": 94,
+          "sma25": 8898.32,
+          "sma75": 8537.72,
+          "rsi": 64.1,
+          "rsi_state": "neutral"
+        }
+      },
+      {
+        "label": "伊藤忠商事",
+        "ticker": "8001",
+        "code": "8001",
+        "review": false,
+        "status": "ok",
+        "as_of": "2026-12-29",
+        "returns": {
+          "1D": {
+            "price": 0.72,
+            "total": null
+          },
+          "1W": {
+            "price": 0.4,
+            "total": null
+          },
+          "1M": {
+            "price": 2.82,
+            "total": null
+          },
+          "3M": {
+            "price": 9.85,
+            "total": null
+          },
+          "6M": {
+            "price": 28.17,
+            "total": null
+          },
+          "YTD": {
+            "price": 20.03,
+            "total": null
+          },
+          "1Y": {
+            "price": 17.64,
+            "total": null
+          },
+          "DD_52WH": {
+            "price": -1.74,
+            "total": null
+          },
+          "UP_52WL": {
+            "price": 30.68,
+            "total": null
+          }
+        },
+        "momentum": {
+          "cross": "golden",
+          "days_since_cross": 99,
+          "sma25": 2305.48,
+          "sma75": 2290.34,
+          "rsi": 58.5,
+          "rsi_state": "neutral"
+        }
+      },
+      {
+        "label": "三井物産",
+        "ticker": "8031",
+        "code": "8031",
+        "review": false,
+        "status": "ok",
+        "as_of": "2026-12-29",
+        "returns": {
+          "1D": {
+            "price": 1.33,
+            "total": null
+          },
+          "1W": {
+            "price": 2.09,
+            "total": null
+          },
+          "1M": {
+            "price": 3.99,
+            "total": null
+          },
+          "3M": {
+            "price": 0.95,
+            "total": null
+          },
+          "6M": {
+            "price": 8.02,
+            "total": null
+          },
+          "YTD": {
+            "price": 5.0,
+            "total": null
+          },
+          "1Y": {
+            "price": 3.94,
+            "total": null
+          },
+          "DD_52WH": {
+            "price": -26.79,
+            "total": null
+          },
+          "UP_52WL": {
+            "price": 10.29,
+            "total": null
+          }
+        },
+        "momentum": {
+          "cross": "dead",
+          "days_since_cross": 27,
+          "sma25": 4689.04,
+          "sma75": 4870.49,
+          "rsi": 57.9,
+          "rsi_state": "neutral"
+        }
+      },
+      {
+        "label": "東京エレクトロン",
+        "ticker": "8035",
+        "code": "8035",
+        "review": false,
+        "status": "ok",
+        "as_of": "2026-12-29",
+        "returns": {
+          "1D": {
+            "price": 2.92,
+            "total": null
+          },
+          "1W": {
+            "price": -0.6,
+            "total": null
+          },
+          "1M": {
+            "price": 0.0,
+            "total": null
+          },
+          "3M": {
+            "price": -28.55,
+            "total": null
+          },
+          "6M": {
+            "price": -44.98,
+            "total": null
+          },
+          "YTD": {
+            "price": 19.76,
+            "total": null
+          },
+          "1Y": {
+            "price": 20.07,
+            "total": null
+          },
+          "DD_52WH": {
+            "price": -47.84,
+            "total": null
+          },
+          "UP_52WL": {
+            "price": 20.07,
+            "total": null
+          }
+        },
+        "momentum": {
+          "cross": "dead",
+          "days_since_cross": 89,
+          "sma25": 8274.68,
+          "sma75": 9606.65,
+          "rsi": 46.9,
+          "rsi_state": "neutral"
+        }
+      },
+      {
+        "label": "三菱商事",
+        "ticker": "8058",
+        "code": "8058",
+        "review": false,
+        "status": "ok",
+        "as_of": "2026-12-29",
+        "returns": {
+          "1D": {
+            "price": 1.41,
+            "total": null
+          },
+          "1W": {
+            "price": 1.11,
+            "total": null
+          },
+          "1M": {
+            "price": 0.72,
+            "total": null
+          },
+          "3M": {
+            "price": 11.97,
+            "total": null
+          },
+          "6M": {
+            "price": 17.63,
+            "total": null
+          },
+          "YTD": {
+            "price": 44.79,
+            "total": null
+          },
+          "1Y": {
+            "price": 45.47,
+            "total": null
+          },
+          "DD_52WH": {
+            "price": -11.73,
+            "total": null
+          },
+          "UP_52WL": {
+            "price": 45.47,
+            "total": null
+          }
+        },
+        "momentum": {
+          "cross": "golden",
+          "days_since_cross": 34,
+          "sma25": 5160.92,
+          "sma75": 4990.67,
+          "rsi": 54.5,
+          "rsi_state": "neutral"
+        }
+      },
+      {
+        "label": "三菱UFJフィナンシャル・グループ",
+        "ticker": "8306",
+        "code": "8306",
+        "review": false,
+        "status": "ok",
+        "as_of": "2026-12-29",
+        "returns": {
+          "1D": {
+            "price": 0.98,
+            "total": null
+          },
+          "1W": {
+            "price": 1.91,
+            "total": null
+          },
+          "1M": {
+            "price": -2.88,
+            "total": null
+          },
+          "3M": {
+            "price": -13.7,
+            "total": null
+          },
+          "6M": {
+            "price": -3.46,
+            "total": null
+          },
+          "YTD": {
+            "price": 24.35,
+            "total": null
+          },
+          "1Y": {
+            "price": 24.17,
+            "total": null
+          },
+          "DD_52WH": {
+            "price": -18.4,
+            "total": null
+          },
+          "UP_52WL": {
+            "price": 24.35,
+            "total": null
+          }
+        },
+        "momentum": {
+          "cross": "dead",
+          "days_since_cross": 47,
+          "sma25": 3122.36,
+          "sma75": 3361.21,
+          "rsi": 47.4,
+          "rsi_state": "neutral"
+        }
+      },
+      {
+        "label": "三井住友フィナンシャルグループ",
+        "ticker": "8316",
+        "code": "8316",
+        "review": false,
+        "status": "ok",
+        "as_of": "2026-12-29",
+        "returns": {
+          "1D": {
+            "price": 0.72,
+            "total": null
+          },
+          "1W": {
+            "price": 0.91,
+            "total": null
+          },
+          "1M": {
+            "price": -1.69,
+            "total": null
+          },
+          "3M": {
+            "price": -10.68,
+            "total": null
+          },
+          "6M": {
+            "price": -5.47,
+            "total": null
+          },
+          "YTD": {
+            "price": 18.96,
+            "total": null
+          },
+          "1Y": {
+            "price": 17.11,
+            "total": null
+          },
+          "DD_52WH": {
+            "price": -16.87,
+            "total": null
+          },
+          "UP_52WL": {
+            "price": 19.8,
+            "total": null
+          }
+        },
+        "momentum": {
+          "cross": "dead",
+          "days_since_cross": 51,
+          "sma25": 3002.98,
+          "sma75": 3184.65,
+          "rsi": 49.1,
+          "rsi_state": "neutral"
+        }
+      },
+      {
+        "label": "みずほフィナンシャルグループ",
+        "ticker": "8411",
+        "code": "8411",
+        "review": false,
+        "status": "ok",
+        "as_of": "2026-12-29",
+        "returns": {
+          "1D": {
+            "price": 1.24,
+            "total": null
+          },
+          "1W": {
+            "price": 1.31,
+            "total": null
+          },
+          "1M": {
+            "price": -0.61,
+            "total": null
+          },
+          "3M": {
+            "price": -9.64,
+            "total": null
+          },
+          "6M": {
+            "price": 0.04,
+            "total": null
+          },
+          "YTD": {
+            "price": 34.3,
+            "total": null
+          },
+          "1Y": {
+            "price": 34.13,
+            "total": null
+          },
+          "DD_52WH": {
+            "price": -13.57,
+            "total": null
+          },
+          "UP_52WL": {
+            "price": 34.3,
+            "total": null
+          }
+        },
+        "momentum": {
+          "cross": "dead",
+          "days_since_cross": 46,
+          "sma25": 7600.76,
+          "sma75": 7949.55,
+          "rsi": 51.6,
+          "rsi_state": "neutral"
+        }
+      },
+      {
+        "label": "東京海上ホールディングス",
+        "ticker": "8766",
+        "code": "8766",
+        "review": false,
+        "status": "ok",
+        "as_of": "2026-12-29",
+        "returns": {
+          "1D": {
+            "price": 0.39,
+            "total": null
+          },
+          "1W": {
+            "price": 1.45,
+            "total": null
+          },
+          "1M": {
+            "price": -1.01,
+            "total": null
+          },
+          "3M": {
+            "price": 12.46,
+            "total": null
+          },
+          "6M": {
+            "price": 21.77,
+            "total": null
+          },
+          "YTD": {
+            "price": 51.73,
+            "total": null
+          },
+          "1Y": {
+            "price": 51.23,
+            "total": null
+          },
+          "DD_52WH": {
+            "price": -4.08,
+            "total": null
+          },
+          "UP_52WL": {
+            "price": 58.14,
+            "total": null
+          }
+        },
+        "momentum": {
+          "cross": "golden",
+          "days_since_cross": null,
+          "sma25": 582.85,
+          "sma75": 563.58,
+          "rsi": 55.9,
+          "rsi_state": "neutral"
+        }
+      },
+      {
+        "label": "NTT",
+        "ticker": "9432",
+        "code": "9432",
+        "review": false,
+        "status": "ok",
+        "as_of": "2026-12-29",
+        "returns": {
+          "1D": {
+            "price": -0.33,
+            "total": null
+          },
+          "1W": {
+            "price": 1.56,
+            "total": null
+          },
+          "1M": {
+            "price": 8.12,
+            "total": null
+          },
+          "3M": {
+            "price": 6.48,
+            "total": null
+          },
+          "6M": {
+            "price": 24.93,
+            "total": null
+          },
+          "YTD": {
+            "price": 15.66,
+            "total": null
+          },
+          "1Y": {
+            "price": 15.01,
+            "total": null
+          },
+          "DD_52WH": {
+            "price": -0.33,
+            "total": null
+          },
+          "UP_52WL": {
+            "price": 27.73,
+            "total": null
+          }
+        },
+        "momentum": {
+          "cross": "golden",
+          "days_since_cross": 4,
+          "sma25": 174.73,
+          "sma75": 172.87,
+          "rsi": 68.9,
+          "rsi_state": "neutral"
+        }
+      },
+      {
+        "label": "KDDI",
+        "ticker": "9433",
+        "code": "9433",
+        "review": false,
+        "status": "ok",
+        "as_of": "2026-12-29",
+        "returns": {
+          "1D": {
+            "price": -0.52,
+            "total": null
+          },
+          "1W": {
+            "price": -0.33,
+            "total": null
+          },
+          "1M": {
+            "price": 3.66,
+            "total": null
+          },
+          "3M": {
+            "price": -1.2,
+            "total": null
+          },
+          "6M": {
+            "price": 6.31,
+            "total": null
+          },
+          "YTD": {
+            "price": 6.65,
+            "total": null
+          },
+          "1Y": {
+            "price": 6.27,
+            "total": null
+          },
+          "DD_52WH": {
+            "price": -7.09,
+            "total": null
+          },
+          "UP_52WL": {
+            "price": 14.71,
+            "total": null
+          }
+        },
+        "momentum": {
+          "cross": "dead",
+          "days_since_cross": 42,
+          "sma25": 2840.0,
+          "sma75": 2891.38,
+          "rsi": 54.2,
+          "rsi_state": "neutral"
+        }
+      },
+      {
+        "label": "ソフトバンク",
+        "ticker": "9434",
+        "code": "9434",
+        "review": false,
+        "status": "ok",
+        "as_of": "2026-12-29",
+        "returns": {
+          "1D": {
+            "price": -0.32,
+            "total": null
+          },
+          "1W": {
+            "price": 0.32,
+            "total": null
+          },
+          "1M": {
+            "price": 7.64,
+            "total": null
+          },
+          "3M": {
+            "price": 5.3,
+            "total": null
+          },
+          "6M": {
+            "price": 21.37,
+            "total": null
+          },
+          "YTD": {
+            "price": 17.41,
+            "total": null
+          },
+          "1Y": {
+            "price": 16.49,
+            "total": null
+          },
+          "DD_52WH": {
+            "price": -0.32,
+            "total": null
+          },
+          "UP_52WL": {
+            "price": 24.05,
+            "total": null
+          }
+        },
+        "momentum": {
+          "cross": "golden",
+          "days_since_cross": 7,
+          "sma25": 243.24,
+          "sma75": 242.1,
+          "rsi": 64.8,
           "rsi_state": "neutral"
         }
       },
@@ -1550,51 +1550,51 @@
         "code": "9983",
         "review": false,
         "status": "ok",
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "returns": {
           "1D": {
-            "price": -1.31,
+            "price": 0.91,
             "total": null
           },
           "1W": {
-            "price": -2.78,
+            "price": -1.48,
             "total": null
           },
           "1M": {
-            "price": -11.61,
+            "price": -10.81,
             "total": null
           },
           "3M": {
-            "price": 11.16,
+            "price": 10.77,
             "total": null
           },
           "6M": {
-            "price": -10.29,
+            "price": -9.8,
             "total": null
           },
           "YTD": {
-            "price": 32.46,
+            "price": 33.67,
             "total": null
           },
           "1Y": {
-            "price": 31.69,
+            "price": 34.97,
             "total": null
           },
           "DD_52WH": {
-            "price": -14.2,
+            "price": -13.41,
             "total": null
           },
           "UP_52WL": {
-            "price": 33.75,
+            "price": 34.97,
             "total": null
           }
         },
         "momentum": {
           "cross": "golden",
-          "days_since_cross": 37,
-          "sma25": 79481.6,
-          "sma75": 76021.87,
-          "rsi": 40.6,
+          "days_since_cross": 38,
+          "sma25": 79164.4,
+          "sma75": 76114.53,
+          "rsi": 43.4,
           "rsi_state": "neutral"
         }
       },
@@ -1604,51 +1604,51 @@
         "code": "9984",
         "review": false,
         "status": "ok",
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "returns": {
           "1D": {
-            "price": -2.34,
+            "price": 0.97,
             "total": null
           },
           "1W": {
-            "price": -4.09,
+            "price": -1.17,
             "total": null
           },
           "1M": {
-            "price": 45.25,
+            "price": 46.66,
             "total": null
           },
           "3M": {
-            "price": -30.57,
+            "price": -27.47,
             "total": null
           },
           "6M": {
-            "price": -30.37,
+            "price": -25.74,
             "total": null
           },
           "YTD": {
-            "price": -1.48,
+            "price": -0.52,
             "total": null
           },
           "1Y": {
-            "price": -2.58,
+            "price": -2.41,
             "total": null
           },
           "DD_52WH": {
-            "price": -49.78,
+            "price": -49.29,
             "total": null
           },
           "UP_52WL": {
-            "price": 60.76,
+            "price": 62.32,
             "total": null
           }
         },
         "momentum": {
           "cross": "dead",
-          "days_since_cross": 43,
-          "sma25": 3608.8,
-          "sma75": 4615.59,
-          "rsi": 60.3,
+          "days_since_cross": 44,
+          "sma25": 3657.24,
+          "sma75": 4591.05,
+          "rsi": 61.1,
           "rsi_state": "neutral"
         }
       }
